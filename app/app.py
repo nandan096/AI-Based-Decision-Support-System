@@ -1,266 +1,318 @@
+import pathlib
 import pandas as pd
 import streamlit as st
-from market import get_best_market_analysis
-from predict import predict_price
 
-# ----------------------------------------------------
-# Page Configuration
-# ----------------------------------------------------
+try:
+    from market import get_best_market_analysis, DEFAULT_TRANSPORT_RATE_PER_KM
+    from predict import (
+        CUTOFFS,
+        get_cost_params,
+        get_crop_metadata,
+        predict_next_trading_day,
+    )
+except ImportError:
+    from app.market import get_best_market_analysis, DEFAULT_TRANSPORT_RATE_PER_KM
+    from app.predict import (
+        CUTOFFS,
+        get_cost_params,
+        get_crop_metadata,
+        predict_next_trading_day,
+    )
+
+REPO_ROOT = pathlib.Path(__file__).resolve().parent.parent
+DATA_PATH = REPO_ROOT / "data" / "Processed Data" / "panel_clean.csv"
 
 st.set_page_config(
     page_title="AI-Based Agricultural Decision Support System",
-    page_icon="🌾",
     layout="wide",
 )
 
-# ----------------------------------------------------
-# Economic & Holding Cost Parameters (per 24h horizon)
-# ----------------------------------------------------
-# Tomato: High transpirational weight loss & perishable decay
-# Potato: Cold storage handling & anti-sprouting buffer
-# Onion: Bagging, dry-shed ventilation, and moisture shrinkage
-HOLDING_COSTS = {
-    "Tomato": 18.0,  # ₹18/qtl/day
-    "Potato": 6.0,   # ₹6/qtl/day
-    "Onion": 4.0     # ₹4/qtl/day
-}
-THETA_BUFFER = 50.0  # Risk buffer threshold (₹/quintal)
-
-# ----------------------------------------------------
-# Load Dataset
-# ----------------------------------------------------
 
 @st.cache_data
-def load_data():
-    df = pd.read_csv("data/Processed Data/Karnataka_Processed.csv")
-    df["Price Date"] = pd.to_datetime(df["Price Date"], format="%d/%m/%Y")
+def load_clean_panel():
+    df = pd.read_csv(DATA_PATH)
+    df["Price Date"] = pd.to_datetime(df["Price Date"])
     return df
 
-df = load_data()
 
-# ----------------------------------------------------
-# Title & Header
-# ----------------------------------------------------
+df_clean = load_clean_panel()
 
-st.title("🌾 AI-Based Agricultural Decision Support System")
-st.subheader("Smart Agricultural Marketing using Artificial Intelligence")
 
+def fmt_rs(val, signed=False, decimals=2):
+    val = float(val)
+    if abs(val) < 0.5 * (10 ** (-decimals)):
+        val = 0.0
+    sign = "-" if val < 0 else ("+" if signed and val > 0 else "")
+    return f"{sign}\u20b9{abs(val):,.{decimals}f}"
+
+st.title("AI-Based Agricultural Decision Support System")
+st.caption(
+    "Karnataka APMC price forecasting (Global OLS on log-returns) and "
+    "variety-aware, freight-adjusted market routing"
+)
 st.markdown("---")
 
-# ====================================================
-# About Project + Farmer Inputs
-# ====================================================
+# ----------------------------------------------------
+# Sidebar / Controls
+# ----------------------------------------------------
+with st.sidebar:
+    st.header("Inputs")
+    crop = st.selectbox("Commodity", ["Onion", "Potato", "Tomato"])
 
-about_col, input_col = st.columns([2, 1])
+    crop_meta = get_crop_metadata(crop)
+    min_days = CUTOFFS[crop]
+    crop_panel = df_clean[
+        (df_clean["Commodity"] == crop) & (df_clean["series_n_days"] >= min_days)
+    ].copy()
 
-with about_col:
-    st.markdown("### 📌 About the Project")
-    st.write(
-        """
-        This AI-Based Decision Support System assists farmers by analyzing 
-        historical agricultural market prices and providing intelligent recommendations.
-        """
+    # Build clean selector options ordered by number of trading days
+    series_opts = (
+        crop_panel.groupby(["Market Name", "Variety"], as_index=False)["Price Date"]
+        .count()
+        .rename(columns={"Price Date": "n_days"})
+        .sort_values("n_days", ascending=False)
     )
-
-    st.markdown("**Key Features**")
-    st.write(
-        """
-        - 🌾 Predicts crop prices using Machine Learning
-        - 🧠 Uses the best-performing model selected for each crop
-        - 📈 Estimates future profit and net returns after storage/spoilage deduction
-        - 💰 Provides Sell / Wait directives based on the Net Holding Return (NHR) engine
-        - 🏪 Recommends the best market accounting for net transport freight
-        - 📊 Uses historical market transaction data across Karnataka APMCs
-        """
+    labels = [
+        f"{r['Market Name']} — {r['Variety']} ({int(r['n_days'])} d)"
+        for _, r in series_opts.iterrows()
+    ]
+    selected_idx = st.selectbox(
+        f"Market & Variety (min {min_days} days)",
+        range(len(labels)),
+        format_func=lambda i: labels[i],
     )
+    sel_market = str(series_opts.iloc[selected_idx]["Market Name"])
+    sel_variety = str(series_opts.iloc[selected_idx]["Variety"])
 
-with input_col:
-    st.subheader("👨‍🌾 Farmer Inputs")
-
-    crop = st.selectbox("Select Crop", ["Onion", "Tomato", "Potato"])
-
-    quantity = st.number_input("Quantity (Quintals)", min_value=1, value=100)
-
-    default_costs = {"Onion": 1500, "Tomato": 800, "Potato": 1000}
-
+    quantity = st.number_input("Quantity (Quintals)", min_value=1, value=100, step=10)
+    default_prod = {"Onion": 1500, "Potato": 1000, "Tomato": 800}[crop]
     production_cost = st.number_input(
-        "Production Cost (₹ / Quintal)",
-        min_value=0,
-        value=default_costs.get(crop, 1000),
-        step=50,
+        "Production Cost (₹ / Qtl)", min_value=0, value=default_prod, step=50
     )
 
-    predict = st.button("🚀 Predict", width="stretch")
+    st.markdown("---")
+    st.subheader("Cost Assumptions")
+    cp = get_cost_params(crop)
+    hold_days = st.number_input(
+        "Expected Gap to Next Auction (days)", min_value=1, max_value=7, value=1
+    )
+    s_day = st.number_input("Storage Cost s (₹/qtl/day)", min_value=0.0, value=float(cp["s_day"]), step=0.5)
+    delta_pct = st.number_input(
+        "Daily Shrinkage / Spoilage δ (%/day)", min_value=0.0, value=float(cp["delta_day"] * 100.0), step=0.1
+    )
+    fee_pct = st.number_input(
+        "Mandi Fee / Cess f (%)", min_value=0.0, value=float(cp["fee"] * 100.0), step=0.5
+    )
+    theta_rs = st.number_input(
+        "Confidence Filter θ (₹/qtl)", min_value=0.0, value=float(cp["theta"]), step=10.0
+    )
 
-st.markdown("---")
+    st.markdown("---")
+    st.subheader("Spatial Routing")
+    transport_rate = st.number_input(
+        "Freight Rate c (₹/km/qtl)",
+        min_value=0.0,
+        value=float(DEFAULT_TRANSPORT_RATE_PER_KM),
+        step=0.5,
+    )
+    switch_surcharge = st.number_input(
+        "Per-Trip Switch Cost (₹/qtl)", min_value=0.0, value=0.0, step=10.0
+    )
+    staleness_days = st.number_input(
+        "Max Quote Age (days)", min_value=1, max_value=30, value=14
+    )
 
-# ====================================================
-# Results Section
-# ====================================================
+# ----------------------------------------------------
+# Stale-Data Banner (especially Tomato ending 2023-11-06)
+# ----------------------------------------------------
+if crop == "Tomato":
+    st.warning(
+        "**Stale Historical Window (Tomato):** Latest Karnataka Tomato record in this dataset is "
+        f"**{crop_meta['data_latest_date']}** (5-month Jun–Nov 2023 surge window only). "
+        "Out-of-sample, no learned model beat Naive persistence (R² ≤ 0), and the 12-month "
+        "calendar term overfits the 6-month window. Tomato defaults conservatively to **SELL NOW**."
+    )
+else:
+    st.info(
+        f"**Historical Panel Snapshot ({crop}):** Clean AGMARKNET data covers "
+        f"**{crop_meta['train_start']}** to **{crop_meta['data_latest_date']}** "
+        f"({crop_meta['n_series']} qualifying series across {crop_meta['n_markets']} markets)."
+    )
 
-if predict:
-    crop_df = df[df["Commodity"] == crop].copy()
-    crop_df = crop_df.groupby("Price Date")["Modal_Price"].mean().reset_index()
-    crop_df = crop_df.sort_values("Price Date")
+# ----------------------------------------------------
+# Run Forecast for Selected (Market, Variety)
+# ----------------------------------------------------
+series_df = crop_panel[
+    (crop_panel["Market Name"] == sel_market) & (crop_panel["Variety"] == sel_variety)
+].copy()
 
-    sample_prices = crop_df["Modal_Price"].tail(30).tolist()
+res = predict_next_trading_day(series_df, crop)
+p_now = res["latest_price"]
+p_hat = res["pred_price"]
+dt_str = res["latest_date"].strftime("%Y-%m-%d")
 
-    if len(sample_prices) < 30:
-        st.error("Not enough historical data available.")
-        st.stop()
+delta_frac = delta_pct / 100.0
+fee_frac = fee_pct / 100.0
+daily_carry_rs = s_day + delta_frac * p_now
+total_carry_rs = daily_carry_rs * hold_days
+fee_on_delta = fee_frac * (p_hat - p_now)
+nhr = (1.0 - fee_frac) * (p_hat - p_now) - total_carry_rs
 
-    latest_month = crop_df["Price Date"].iloc[-1].month
-    predicted_price = predict_price(sample_prices, crop, month=latest_month)
-    today_price = sample_prices[-1]
+# Decision rule: Tomato defaults to SELL NOW (conservative fallback; Naive beats/ties all models)
+if crop == "Tomato":
+    directive = "SELL NOW"
+    directive_note = (
+        "Conservative fallback: Tomato learned models did not beat Naive persistence out-of-sample, "
+        "and blind holding lost money during the post-surge Aug–Nov 2023 decline."
+    )
+elif nhr > theta_rs:
+    directive = "WAIT"
+    directive_note = (
+        f"Projected net gain ({fmt_rs(nhr, signed=True)}/qtl) clears the ₹{theta_rs:.0f}/qtl confidence filter "
+        f"after deducting ₹{total_carry_rs:.2f}/qtl carrying cost and {fee_pct:.1f}% fee on the price change."
+    )
+else:
+    directive = "SELL NOW"
+    directive_note = (
+        f"Projected net return ({fmt_rs(nhr, signed=True)}/qtl) does not clear the ₹{theta_rs:.0f}/qtl confidence filter "
+        f"(₹{total_carry_rs:.2f}/qtl carrying cost + {fee_pct:.1f}% fee on price change)."
+    )
 
-    # ----------------------------------------------------
-    # True Net Holding Return (NHR) Engine
-    # NHR = (P_hat_{t+1} - P_t) - (C_storage + C_spoilage)
-    # Decision = WAIT if NHR >= THETA_BUFFER else SELL NOW
-    # ----------------------------------------------------
-    storage_and_spoilage_cost = HOLDING_COSTS.get(crop, 5.0)
-    gross_price_change = predicted_price - today_price
-    percentage_change = (gross_price_change / today_price) * 100
+# ----------------------------------------------------
+# Section 1: Forecast & NHR Directive
+# ----------------------------------------------------
+st.subheader(f"1. Next-Trading-Day Forecast — {sel_market} ({crop}, {sel_variety})")
 
-    nhr = gross_price_change - storage_and_spoilage_cost
-
-    if nhr >= THETA_BUFFER:
-        recommendation = "WAIT"
-        rec_status = "success"
-        reason = (
-            f"Projected price appreciation (+₹{gross_price_change:.2f}/Qtl) "
-            f"exceeds holding & spoilage costs (₹{storage_and_spoilage_cost:.2f}/Qtl) "
-            f"and clears the ₹{THETA_BUFFER:.2f}/Qtl risk buffer threshold "
-            f"(Net Holding Return: +₹{nhr:.2f}/Qtl)."
-        )
-    else:
-        recommendation = "SELL NOW"
-        rec_status = "error"
-        if gross_price_change > 0:
-            reason = (
-                f"Gross price rise (+₹{gross_price_change:.2f}/Qtl) is insufficient. "
-                f"After deducting daily holding & spoilage degradation (₹{storage_and_spoilage_cost:.2f}/Qtl), "
-                f"the Net Holding Return is only ₹{nhr:.2f}/Qtl, failing to satisfy "
-                f"the ₹{THETA_BUFFER:.2f}/Qtl risk buffer."
-            )
-        else:
-            reason = (
-                f"Price is projected to decline or remain stagnant (Gross Change: ₹{gross_price_change:.2f}/Qtl). "
-                f"Holding carries uncompensated market and spoilage risk."
-            )
-
-    # ====================================================
-    # Prediction Result
-    # ====================================================
-
-    st.subheader("📊 Prediction & Decision Support Output")
-
-    c1, c2, c3, c4 = st.columns(4)
-    c1.metric("Prevailing Modal Price", f"₹{today_price:.2f}")
-    c2.metric("Predicted 24h Price", f"₹{predicted_price:.2f}")
-    c3.metric("Gross Change", f"₹{gross_price_change:.2f} ({percentage_change:.2f}%)")
+c1, c2, c3, c4 = st.columns(4)
+c1.metric(f"Prevailing Price ({dt_str})", fmt_rs(p_now))
+if crop == "Tomato":
+    c2.metric(
+        "Next Trading Day (Fallback)",
+        fmt_rs(p_now),
+        delta="Naive (0.0%)",
+        delta_color="off",
+        delta_arrow="off", 
+    )
+    c3.metric(
+        f"Daily Carry Cost ({hold_days}d)",
+        f"{fmt_rs(daily_carry_rs)}/d",
+        delta=f"Total {fmt_rs(total_carry_rs)}/qtl", delta_color="off", delta_arrow="off",
+    )
+    c4.metric(
+        "NHR Decision Basis",
+        "SELL NOW",
+        delta="Raw OLS suppressed",
+        delta_color="off",
+        delta_arrow="off", 
+    )
+else:
+    c2.metric(
+        "Next Trading Day (OLS)",
+        fmt_rs(p_hat),
+        delta=f"{res['gross_change']:+.2f} ({res['pct_change']:+.2f}%)",
+    )
+    c3.metric(
+        f"Daily Carry Cost ({hold_days}d)",
+        f"{fmt_rs(daily_carry_rs)}/d",
+        delta=f"Total {fmt_rs(total_carry_rs)}/qtl", delta_color="off", delta_arrow="off",
+    )
     c4.metric(
         "Net Holding Return (NHR)",
-        f"₹{nhr:.2f} / Qtl",
-        help=f"Gross change minus daily holding & spoilage cost (₹{storage_and_spoilage_cost:.2f}/Qtl)",
+        f"{fmt_rs(nhr, signed=True)}/qtl",
+        delta=f"Filter θ = {fmt_rs(theta_rs, decimals=0)}", delta_color="off", delta_arrow="off",
     )
 
-    if recommendation == "WAIT":
-        st.success(f"✅ Directive: **{recommendation}**")
-    else:
-        st.error(f"❌ Directive: **{recommendation}**")
-
-    st.info(f"💡 **Economic Justification:** {reason}")
-
-    st.markdown("---")
-
-    # ====================================================
-    # Profit Analysis
-    # ====================================================
-
-    today_revenue = today_price * quantity
-    today_profit = (today_price - production_cost) * quantity
-
-    total_holding_cost = storage_and_spoilage_cost * quantity
-    tomorrow_revenue = predicted_price * quantity
-    tomorrow_profit = (predicted_price - production_cost) * quantity - total_holding_cost
-
-    profit_difference = tomorrow_profit - today_profit
-
-    st.subheader("💰 Farmer Profit Analysis (Adjusted for Holding Overheads)")
-
-    p1, p2 = st.columns(2)
-    with p1:
-        st.metric("Today's Revenue", f"₹{today_revenue:,.2f}")
-        st.metric("Today's Net Margin", f"₹{today_profit:,.2f}")
-
-    with p2:
-        st.metric("Projected Revenue (Day t+1)", f"₹{tomorrow_revenue:,.2f}")
-        st.metric(
-            "Projected Net Margin (After Holding)",
-            f"₹{tomorrow_profit:,.2f}",
-            help=f"Includes deduction of ₹{total_holding_cost:,.2f} storage & spoilage cost.",
-        )
-
-    if profit_difference >= (THETA_BUFFER * quantity):
-        st.success(
-            f"💰 Expected Net Gain if you WAIT: +₹{profit_difference:,.2f} "
-            f"(Clears total risk threshold buffer of ₹{THETA_BUFFER * quantity:,.2f})"
-        )
-    elif profit_difference > 0:
-        st.warning(
-            f"⚠️ Marginal Gain: +₹{profit_difference:,.2f} "
-            f"(Does not clear the minimum risk buffer of ₹{THETA_BUFFER * quantity:,.2f}; selling now recommended)"
-        )
-    else:
-        st.warning(
-            f"📉 Opportunity Loss if you WAIT: -₹{abs(profit_difference):,.2f} "
-            f"(Sell now to protect realized profit)"
-        )
-
-    st.markdown("---")
-
-    # ====================================================
-    # Best Market (Net Realized Return)
-    # ====================================================
-
-    best_market, best_net_price, market_table = get_best_market_analysis(df, crop)
-
-    st.subheader("🏪 Recommended Market (Net Realized Return)")
-
-    m1, m2 = st.columns(2)
-    with m1:
-        st.metric("🏆 Best Market", best_market)
-
-    with m2:
-        st.metric(
-            "Net Take-Home Price",
-            f"₹{best_net_price:,.2f} / Qtl",
-            help="Market modal price minus estimated transportation freight cost.",
-        )
-
-    st.info(
-        "💡 **Freight Arbitrage Reality:** Market recommendations factor in **Net Realized Price** "
-        "(Modal Price − Transportation Freight) calculated from the Bengaluru/Ramanagara agricultural "
-        "production centroid at ₹2.0/km per quintal. This prevents misleading recommendations for distant mandis "
-        "with deceptive unadjusted spot prices."
-    )
-
-    st.markdown("---")
-
-    # ====================================================
-    # Market Comparison Table
-    # ====================================================
-
-    st.subheader("📊 Top 10 Market Comparison")
-
-    st.dataframe(market_table, width="stretch", hide_index=True)
-
+if directive == "WAIT":
+    st.success(f"**Directive: {directive}** — {directive_note}")
 else:
-    st.info("👈 Select your crop and inputs above, then click **🚀 Predict**")
+    st.error(f"**Directive: {directive}** — {directive_note}")
+
+st.caption(
+    "**Execution-timing note:** Forecasts target the **next observed trading day** (not necessarily "
+    "tomorrow if the yard is closed). AGMARKNET publishes modal prices after auctions close. "
+    "The 1-day reversal signal only applies if the prevailing price above is visible **before** "
+    "you commit to selling; in our delayed-execution backtest (1-day publication lag), Onion and "
+    "Potato holding gains were statistically indistinguishable from zero (+₹1.5 and +₹2.4/qtl). "
+    "The **θ = ₹50/qtl** threshold acts as a **confidence filter** to avoid marginal holding calls — "
+    "it does not shield against model error (OOF RMSE ≈ ₹273–₹331/qtl)."
+)
+
+for w in res["warnings"]:
+    st.caption(f"Note: {w}")
+
+# Compact lot-level arithmetic
+with st.expander("Lot-Level Margin & Feature Diagnostics"):
+    if crop == "Tomato":
+        st.caption(
+            f"Suppressed diagnostic -- raw Tomato OLS output: ₹{p_hat:,.2f} "
+            f"(r_hat = {res['r_hat']:+.4f}, unadjusted NHR = {fmt_rs(nhr, signed=True)}/qtl). "
+            "Excluded from headline recommendation because the 12-month calendar term overfits "
+            "the 6-month Jun-Nov 2023 window."
+        )
+    today_rev = p_now * quantity
+    today_margin = (p_now - production_cost) * quantity
+    next_rev = p_hat * quantity
+    next_margin = (p_hat - production_cost) * quantity - (total_carry_rs * quantity) - (fee_frac * p_hat * quantity)
+    today_margin_after_fee = (p_now - production_cost) * quantity - (fee_frac * p_now * quantity)
+    diff_margin = next_margin - today_margin_after_fee
+
+    m1, m2, m3 = st.columns(3)
+    m1.metric("Sell Today Net Margin (after fee)", f"₹{today_margin_after_fee:,.0f}")
+    m2.metric("Projected Next-Day Margin (after fee & carry)", f"₹{next_margin:,.0f}")
+    m3.metric("Expected NHR Difference (Lot)", fmt_rs(diff_margin, signed=True, decimals=0))
+
+    feat_df = pd.DataFrame(
+        [{"Feature": k, "Value": round(v, 5)} for k, v in res["features"].items()]
+    )
+    st.dataframe(feat_df, width="stretch", hide_index=True)
 
 st.markdown("---")
 
-st.caption(
-    "AI-Based Decision Support System | Built using Streamlit, Scikit-learn and Python"
+# ----------------------------------------------------
+# Section 2: Same-Variety Spatial Routing (NRP)
+# ----------------------------------------------------
+st.subheader(f"2. Same-Variety Market Routing — {crop} [{sel_variety}]")
+
+sp_summary, sp_table = get_best_market_analysis(
+    df_clean,
+    crop=crop,
+    variety=sel_variety,
+    transport_rate=transport_rate,
+    fee_rate=fee_frac,
+    switch_surcharge=switch_surcharge,
+    staleness_limit_days=staleness_days,
+    top_n=10,
 )
+
+if sp_summary["n_active_markets"] >= 2:
+    s1, s2, s3, s4 = st.columns(4)
+    s1.metric("Best NRP Market", sp_summary["best_market"], f"{sp_summary['best_dist_km']:.0f} km")
+    s2.metric("Best Net Realized Price", f"₹{sp_summary['best_net_price']:,.2f}/qtl")
+    s3.metric(
+        f"Gain vs Nearest ({sp_summary['nearest_market']})",
+        f"{fmt_rs(sp_summary['gain_vs_nearest'], signed=True)}/qtl",
+    )
+    s4.metric(
+        f"Gain vs Highest Nominal ({sp_summary['highest_nominal_market']})",
+        f"{fmt_rs(sp_summary['gain_vs_highest_nominal'], signed=True)}/qtl",
+    )
+
+if sp_summary["n_active_markets"] < 2:
+    st.caption(
+        f"Only {sp_summary['n_active_markets']} active market reported `{crop} [{sel_variety}]` "
+        f"within {staleness_days} days of {sp_summary['ref_date'].strftime('%Y-%m-%d')}."
+    )
+
+st.caption(
+    f"Matches **exact same `(Commodity, Variety)`** across quotes within {staleness_days} days of "
+    f"**{sp_summary['ref_date'].strftime('%Y-%m-%d')}** ({sp_summary['n_active_markets']} active markets; "
+    "2 verified Madhugiri Onion errors excluded). Distances are hand-entered road estimates from the "
+    "Bengaluru–Ramanagara production centroid (single-origin illustration; excludes loading/unloading "
+    "and minimum truckload constraints). Historical ex-ante routing outperformed both nearest-mandi "
+    "and highest-nominal quotes even with delayed AGMARKNET data."
+)
+
+st.dataframe(sp_table, width="stretch", hide_index=True)
+
+st.markdown("---")
+st.caption("AI-Based Decision Support System | Data: panel_clean.csv (AGMARKNET Karnataka)")

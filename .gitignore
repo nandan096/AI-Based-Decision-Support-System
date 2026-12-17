@@ -14,3 +14,5 @@ __pycache__/
 # OS Files
 .DS_Store
 Thumbs.db
+Models/models/legacy/
+data/Processed Data/panel_all_with_flags.csv

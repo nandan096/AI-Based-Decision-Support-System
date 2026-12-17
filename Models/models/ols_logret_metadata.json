@@ -1,0 +1,106 @@
+{
+  "model_family": "Global OLS on next-trading-day log-returns (full-rank 9 features)",
+  "feature_cols": [
+    "r_lag1",
+    "r_lag2",
+    "r_lag3",
+    "r_lag7",
+    "r_vol5",
+    "month_sin",
+    "month_cos",
+    "dow_sin",
+    "dow_cos"
+  ],
+  "dropped_collinear": "r_mean3 = (r_lag1 + r_lag2 + r_lag3) / 3",
+  "cutoffs_min_days": {
+    "Onion": 100,
+    "Potato": 100,
+    "Tomato": 50
+  },
+  "max_target_gap_days": 7,
+  "data_file": "data/Processed Data/panel_clean.csv",
+  "timing_note": "1-trading-day log-return forecast conditioned on info <= t-1. Same-day execution (P_{t-1} -> P_t) assumes live pre-sale visibility of P_{t-1}; under delayed execution (P_t -> P_{t+1}), holding gains are null.",
+  "cost_params": {
+    "Onion": {
+      "s_day": 1.0,
+      "delta_day": 0.002,
+      "fee": 0.015,
+      "theta": 50.0
+    },
+    "Potato": {
+      "s_day": 1.0,
+      "delta_day": 0.002,
+      "fee": 0.015,
+      "theta": 50.0
+    },
+    "Tomato": {
+      "s_day": 2.0,
+      "delta_day": 0.02,
+      "fee": 0.015,
+      "theta": 50.0
+    }
+  },
+  "spatial_params": {
+    "default_freight_rs_per_km_qtl": 2.0,
+    "staleness_limit_days": 14,
+    "match_on": [
+      "Commodity",
+      "Variety"
+    ],
+    "excluded_errors": [
+      {
+        "Commodity": "Onion",
+        "Market Name": "Madhugiri",
+        "Price Date": "2024-05-15",
+        "Modal_Price_min": 9999
+      },
+      {
+        "Commodity": "Onion",
+        "Market Name": "Madhugiri",
+        "Price Date": "2024-05-22",
+        "Modal_Price_min": 12499
+      }
+    ]
+  },
+  "crops": {
+    "Onion": {
+      "artifact": "Models/models/onion_ols_logret.joblib",
+      "n_train_rows": 5104,
+      "n_series": 20,
+      "n_markets": 15,
+      "n_dates": 562,
+      "train_start": "2023-06-15",
+      "train_end": "2025-06-11",
+      "data_latest_date": "2025-06-11",
+      "in_sample_r2": 0.1476,
+      "in_sample_adj_r2": 0.1461,
+      "max_pred_diff_vs_10feat": 9.159339953157541e-16
+    },
+    "Potato": {
+      "artifact": "Models/models/potato_ols_logret.joblib",
+      "n_train_rows": 4215,
+      "n_series": 13,
+      "n_markets": 12,
+      "n_dates": 670,
+      "train_start": "2023-06-15",
+      "train_end": "2025-06-11",
+      "data_latest_date": "2025-06-11",
+      "in_sample_r2": 0.2055,
+      "in_sample_adj_r2": 0.2038,
+      "max_pred_diff_vs_10feat": 1.2212453270876722e-15
+    },
+    "Tomato": {
+      "artifact": "Models/models/tomato_ols_logret.joblib",
+      "n_train_rows": 800,
+      "n_series": 15,
+      "n_markets": 15,
+      "n_dates": 130,
+      "train_start": "2023-06-14",
+      "train_end": "2023-11-06",
+      "data_latest_date": "2023-11-06",
+      "in_sample_r2": 0.0801,
+      "in_sample_adj_r2": 0.0697,
+      "max_pred_diff_vs_10feat": 5.134781488891349e-16
+    }
+  }
+}

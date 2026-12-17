@@ -1,10 +1,12 @@
-import pandas as pd
+﻿import pandas as pd
 
-# Standard agricultural transport freight rate in Karnataka (₹2.0 per quintal per km)
+# Default illustrative agricultural freight rate (Rs. per quintal per km)
 DEFAULT_TRANSPORT_RATE_PER_KM = 2.0
+DEFAULT_MANDI_FEE_RATE = 0.015
+DEFAULT_STALENESS_LIMIT_DAYS = 14
 
-# Actual road distances (km) from Bengaluru-Ramanagara production centroid 
-# across all 41 monitored Karnataka APMC markets
+# Hand-entered road distances (km) from the Bengaluru-Ramanagara production centroid.
+# Defines 66 Karnataka APMC keys (covers all 51 unique markets in panel_clean.csv with 0 fallbacks).
 MARKET_DISTANCES_KM = {
     "Ramanagara": 15,
     "Channapatna": 25,
@@ -49,7 +51,7 @@ MARKET_DISTANCES_KM = {
     "Jamkhandi": 542,
     "Gulbarga": 575,
     "Bidar": 670,
-    # Added: previously unmapped markets (distances from Ramanagara, via Google Maps)
+    # Additional Karnataka markets mapped from Ramanagara centroid
     "Arakalgud": 170,
     "Bagepalli": 156,
     "Bagalkot(Bilagi)": 490,
@@ -77,9 +79,10 @@ MARKET_DISTANCES_KM = {
     "Udupi": 379,
 }
 
-# Case-insensitive and trimmed lookup dictionary to prevent string matching issues
+# Case-insensitive lookup dictionary
 NORMALIZED_DISTANCES = {k.strip().lower(): v for k, v in MARKET_DISTANCES_KM.items()}
-# Spelling variants seen in the actual CSV that refer to the same market
+
+# Spelling variants appearing in AGMARKNET CSV referring to the same APMC yard
 NAME_ALIASES = {
     "arasikere": "arsikere",
     "bagalakot": "bagalkot",
@@ -87,85 +90,147 @@ NAME_ALIASES = {
     "channapatana": "channapatna",
     "mysore (bandipalya)": "mysore",
 }
+for _alias, _canonical in NAME_ALIASES.items():
+    if _canonical in NORMALIZED_DISTANCES:
+        NORMALIZED_DISTANCES[_alias] = NORMALIZED_DISTANCES[_canonical]
 
-for alias, canonical in NAME_ALIASES.items():
-    if canonical in NORMALIZED_DISTANCES:
-        NORMALIZED_DISTANCES[alias] = NORMALIZED_DISTANCES[canonical]
-
-# State median highway distance used only if an unmapped mandi is encountered
 STATE_MEDIAN_DISTANCE_KM = 265
 
 
+def resolve_distance(market_name):
+    cleaned = str(market_name).strip().lower()
+    if cleaned in NORMALIZED_DISTANCES:
+        return float(NORMALIZED_DISTANCES[cleaned]), False
+    return float(STATE_MEDIAN_DISTANCE_KM), True
+
+
+def exclude_verified_spatial_errors(df):
+    """Excludes the 2 verified isolated Madhugiri Onion clerical errors (Rs.10k / Rs.12.5k)."""
+    dt = pd.to_datetime(df["Price Date"])
+    bad = (
+        (df["Commodity"] == "Onion")
+        & (df["Market Name"] == "Madhugiri")
+        & (
+            ((dt == "2024-05-15") & (df["Modal_Price"] >= 9999))
+            | ((dt == "2024-05-22") & (df["Modal_Price"] >= 12499))
+        )
+    )
+    return df[~bad].copy()
+
+
 def get_best_market_analysis(
-    df, crop, transport_rate=DEFAULT_TRANSPORT_RATE_PER_KM, top_n=10
+    df,
+    crop,
+    variety=None,
+    transport_rate=DEFAULT_TRANSPORT_RATE_PER_KM,
+    fee_rate=DEFAULT_MANDI_FEE_RATE,
+    switch_surcharge=0.0,
+    staleness_limit_days=DEFAULT_STALENESS_LIMIT_DAYS,
+    top_n=10,
 ):
     """
-    Ranks mandis by Net Realized Price (NRP = Modal Price - Freight Tariff).
-    Uses true physical centroid highway distances for all 41 APMC markets.
+    Ranks Karnataka APMC markets by Net Realized Price (NRP) using exact
+    same-(Commodity, Variety) matching:
+        NRP = (1 - fee_rate) * Modal_Price - transport_rate * Distance_km - switch_cost
+    where switch_cost applies only to markets other than the nearest active mandi.
     """
-    crop_df = df[df['Commodity'] == crop].copy()
+    work = exclude_verified_spatial_errors(df)
+    work["Price Date"] = pd.to_datetime(work["Price Date"])
+    market_col = "Market Name" if "Market Name" in work.columns else "Market"
 
-    # Accommodate both 'Market Name' and 'Market' column naming
-    market_col = 'Market Name' if 'Market Name' in crop_df.columns else 'Market'
+    crop_df = work[work["Commodity"] == crop].copy()
+    if crop_df.empty:
+        raise ValueError(f"No rows found for crop: {crop}")
 
-    # Retrieve the latest market price record for each APMC market,
-    # then drop markets whose most recent price is too old to trust
+    if "Variety" in crop_df.columns:
+        if variety is None:
+            variety = crop_df["Variety"].value_counts().index[0]
+        crop_df = crop_df[crop_df["Variety"] == variety].copy()
+        if crop_df.empty:
+            raise ValueError(f"No rows found for {crop} [{variety}]")
+
     latest = (
-        crop_df.sort_values('Price Date')
-        .groupby(market_col)
+        crop_df.sort_values("Price Date")
+        .groupby(market_col, as_index=False)
         .last()
-        .reset_index()
     )
 
-    most_recent_date = crop_df['Price Date'].max()
-    STALENESS_LIMIT_DAYS = 14
+    ref_date = crop_df["Price Date"].max()
     latest = latest[
-        (most_recent_date - latest['Price Date']).dt.days <= STALENESS_LIMIT_DAYS
+        (ref_date - latest["Price Date"]).dt.days <= staleness_limit_days
     ].reset_index(drop=True)
 
-    # 1. Clean market names and map to real highway distances
-    def resolve_distance(market_name):
-        cleaned = str(market_name).strip().lower()
-        if cleaned in NORMALIZED_DISTANCES:
-            return NORMALIZED_DISTANCES[cleaned]
-        print(f"[Warning] Unmapped Mandi: '{market_name}'. Using state median {STATE_MEDIAN_DISTANCE_KM} km.")
-        return STATE_MEDIAN_DISTANCE_KM
+    dists = latest[market_col].apply(resolve_distance)
+    latest["Distance (km)"] = [d[0] for d in dists]
+    latest["Fallback_Dist"] = [d[1] for d in dists]
 
-    latest['Distance (km)'] = latest[market_col].apply(resolve_distance)
+    nearest_idx = latest["Distance (km)"].idxmin()
+    nearest_market = str(latest.loc[nearest_idx, market_col])
 
-    # 2. Compute freight deduction: c * d_m (Rs. 2.0/km/qtl)
-    latest['Transport Cost (₹/Qtl)'] = (
-        latest['Distance (km)'] * transport_rate
+    latest["Switch Cost (₹/Qtl)"] = [
+        0.0 if str(m) == nearest_market else float(switch_surcharge)
+        for m in latest[market_col]
+    ]
+    latest["Transport Cost (₹/Qtl)"] = (
+        latest["Distance (km)"] * float(transport_rate)
+    ).round(2)
+    latest["Mandi Fee (₹/Qtl)"] = (
+        latest["Modal_Price"] * float(fee_rate)
+    ).round(2)
+    latest["Net Price (₹/Qtl)"] = (
+        latest["Modal_Price"] * (1.0 - float(fee_rate))
+        - latest["Transport Cost (₹/Qtl)"]
+        - latest["Switch Cost (₹/Qtl)"]
     ).round(2)
 
-    # 3. Compute Net Realized Price: NRP = P_m - (c * d_m)
-    latest['Net Price (₹/Qtl)'] = (
-        latest['Modal_Price'] - latest['Transport Cost (₹/Qtl)']
-    ).round(2)
+    latest = latest.sort_values(
+        ["Net Price (₹/Qtl)", "Distance (km)"], ascending=[False, True]
+    ).reset_index(drop=True)
 
-    # 4. Rank by take-home Net Realized Price
-    latest = latest.sort_values('Net Price (₹/Qtl)', ascending=False).reset_index(
-        drop=True
-    )
+    best_row = latest.iloc[0]
+    nearest_row = latest[latest[market_col] == nearest_market].iloc[0]
+    highest_nom_row = latest.sort_values(
+        ["Modal_Price", "Distance (km)"], ascending=[False, True]
+    ).iloc[0]
 
-    best_market = latest.iloc[0][market_col]
-    best_net_price = latest.iloc[0]['Net Price (₹/Qtl)']
-
-    # 5. Format display table
-    market_table = latest[[
+    display = latest[[
         market_col,
-        'Distance (km)',
-        'Modal_Price',
-        'Transport Cost (₹/Qtl)',
-        'Net Price (₹/Qtl)',
+        "Price Date",
+        "Distance (km)",
+        "Modal_Price",
+        "Transport Cost (₹/Qtl)",
+        "Mandi Fee (₹/Qtl)",
+        "Switch Cost (₹/Qtl)",
+        "Net Price (₹/Qtl)",
     ]].head(top_n).copy()
-
-    market_table.columns = [
-        'Market',
-        'Est. Distance (km)',
-        'Gross Price (₹/Qtl)',
-        'Transport Cost (₹/Qtl)',
-        'Net Realized Price (₹/Qtl)',
+    display["Price Date"] = display["Price Date"].dt.strftime("%Y-%m-%d")
+    display.columns = [
+        "Market",
+        "Quote Date",
+        "Distance (km)",
+        "Gross Price (₹/Qtl)",
+        "Freight (₹/Qtl)",
+        "Mandi Fee (₹/Qtl)",
+        "Switch Cost (₹/Qtl)",
+        "Net Realized Price (₹/Qtl)",
     ]
 
-    return best_market, best_net_price, market_table
+    summary = {
+        "variety": variety,
+        "ref_date": ref_date,
+        "n_active_markets": int(len(latest)),
+        "best_market": str(best_row[market_col]),
+        "best_net_price": float(best_row["Net Price (₹/Qtl)"]),
+        "best_dist_km": float(best_row["Distance (km)"]),
+        "nearest_market": nearest_market,
+        "nearest_net_price": float(nearest_row["Net Price (₹/Qtl)"]),
+        "gain_vs_nearest": float(best_row["Net Price (₹/Qtl)"] - nearest_row["Net Price (₹/Qtl)"]),
+        "highest_nominal_market": str(highest_nom_row[market_col]),
+        "highest_nominal_net_price": float(highest_nom_row["Net Price (₹/Qtl)"]),
+        "gain_vs_highest_nominal": float(
+            best_row["Net Price (₹/Qtl)"] - highest_nom_row["Net Price (₹/Qtl)"]
+        ),
+        "n_fallback_dist": int(latest["Fallback_Dist"].sum()),
+    }
+
+    return summary, display

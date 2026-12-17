@@ -1,254 +1,202 @@
-# 🌾 AI-Based Decision Support System for Agricultural Price Prediction and Market Recommendation
+# AI-Based Decision Support System for Agricultural Price Prediction and Market Recommendation
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-Deployed-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![License](https://img.shields.io/badge/License-Educational-green?style=flat)
+![Streamlit](https://img.shields.io/badge/Streamlit-1.59.1-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.6.1-F7931E?style=flat&logo=scikit-learn&logoColor=white)
+![License](https://img.shields.io/badge/License-Educational_%26_Research-green?style=flat)
 
-A freight-aware decision support system for smallholder farmers in Karnataka, India. The system forecasts next-day prices for onion, tomato and potato, converts the forecast into a **SELL NOW** or **WAIT** recommendation after accounting for storage and spoilage costs, and ranks APMC markets (mandis) by net price after transport freight.
+A freight-aware decision support system for Karnataka APMC markets (mandis) covering **Onion**, **Potato**, and **Tomato**. It pairs next-trading-day log-return forecasting with a Net Holding Return (NHR) sell/wait engine and exact same-variety, freight-adjusted market routing.
 
----
-
-## 🌐 Live Application & Source Code
-
-- **Live Interactive Dashboard:** https://ai-based-decision-support-system.streamlit.app/
-- **GitHub Repository:** https://github.com/nandan096/AI-Based-Decision-Support-System
+- **Live Application:** https://ai-based-decision-support-system.streamlit.app/
+- **Repository:** https://github.com/nandan096/AI-Based-Decision-Support-System
 
 ---
 
-## 📌 Project Overview
+## Core Findings at a Glance
 
-Agricultural commodity prices in India are volatile because of weather, harvest gluts and supply chain friction. Market portals such as AGMARKNET report only historical spot prices, which pushes farmers toward distressed sales.
-
-This project combines forecasting with economic decision support:
-
-1. **Rigorous Model Selection:** Linear Regression (OLS), Random Forest and Gradient Boosting are compared per commodity using time-series cross-validation and Diebold-Mariano significance tests against a naive persistence baseline.
-2. **Economic Decision Engine:** A Net Holding Return (NHR) rule turns the predicted price into a Sell/Wait directive, using per-crop storage and spoilage costs and a risk buffer.
-3. **Transport-Aware Mandi Recommendation:** Mandis are ranked by Net Realized Price (modal price minus freight cost), so farmers are not drawn to distant markets whose premiums disappear after transport.
+1. **Short-term reversal, not inertia:** Across 5-fold expanding-window evaluation on log-returns, a compact **Global OLS** model is the only candidate that significantly beats Naive persistence on both Onion and Potato after Holm–Bonferroni correction, without being beaten by ARIMA or LightGBM. Its predictive power comes from **1-trading-day reversal** of noisy/sticky modal quotes (`r_lag1` = `−0.3805` Onion, `−0.4907` Potato), not weekly seasonality or price inertia.
+2. **Execution timing matters for sell/wait:** Under **same-day execution** (assuming the farmer sees $P_{t-1}$ before selling), OLS beats `Always-Sell` (`+₹28.8/qtl` Onion, `+₹24.7/qtl` Potato). Under **realistic delayed execution** (AGMARKNET publishes modal prices after auctions close, so `info ≤ t−1` trades $P_t \to P_{t+1}$), those gains collapse to statistical noise (`+₹1.5` and `+₹2.4/qtl`). With a `θ = ₹50/qtl` confidence filter, NHR behaves as a low-trigger safeguard (`2.9%` / `4.6%` / `1.0%` `WAIT`) rather than an active profit engine.
+3. **Variety-aware spatial routing holds up:** Matching exact `(Commodity, Variety)` pairs and ranking by Net Realized Price (NRP) using lagged `1–7` day quotes outperforms **both** the nearest mandi and the highest nominal quote—even under a `2.5×` outlier filter, `1.5%` mandi fee, and `₹50/qtl` per-trip switching surcharge (`+₹121.7` Onion, `+₹162.3` Potato, `+₹160.0` Tomato vs. Nearest).
 
 ---
 
-## 📊 Dataset & Preprocessing
+## Dataset & Preprocessing
 
-Data comes from the **AGMARKNET** portal:
+Source data comes from **AGMARKNET** (`737,392` raw records across India), filtered to Karnataka and processed into `data/Processed Data/panel_clean.csv` via `scripts/build_panel.py`.
 
-- **Raw Records:** 737,392 records across India
-- **Regional Focus:** Karnataka APMC markets (51 mandis)
-- **Target Commodities:** Onion, Tomato, Potato
-- **Cleaned Dataset:** 12,774 records spanning 24 months (June 2023 – June 2025)
-- **Forecasting Series:** Daily series per commodity: 730 observations for onion and potato, 139 for tomato (tomato trades on a discontinuous, perishability-driven calendar)
+| Scope                     |        Rows         |      Markets       | Series `(Commodity, Market, Variety)` | Coverage                              |
+| :------------------------ | :-----------------: | :----------------: | :-----------------------------------: | :------------------------------------ |
+| **Clean Panel (All)**     |       12,902        |     51 unique      |                  143                  | Jun 2023 – Jun 2025                   |
+| Onion (clean / forecast)  | 6,323 / 5,104 train | 43 / 15 qualifying |        20 forecast (`≥100` d)         | 2023-06-15 – 2025-06-11 (`562` dates) |
+| Potato (clean / forecast) | 5,172 / 4,215 train | 35 qualifying pool |        13 forecast (`≥100` d)         | through 2025-06-11 (`670` dates)      |
+| Tomato (clean / forecast) |  1,407 / 800 train  | 35 qualifying pool |         15 forecast (`≥50` d)         | ends **2023-11-06** (`130` dates)     |
 
-**Preprocessing pipeline:**
+_Forecasting panel total (cutoff `Onion ≥ 100`, `Potato ≥ 100`, `Tomato ≥ 50` observed trading days): `10,801` rows, `48` series, `23` markets._
 
-- Removal of zero-price records
-- 99th-percentile outlier filtering
-- Datetime standardization
-- Missing dates (market closures and holidays) filled by forward/backward fill for storable crops (onion, potato); tomato kept on its discontinuous trading calendar
-- Commodity-wise separation
+**Key cleaning rules:**
 
----
+- Removed `38` records below `₹200/qtl` (unit-entry errors: `37` Shimoga, `1` Bagepalli) and `14` isolated `≥ 3×` price reversals, replacing an older global `₹8,000` cap that discarded valid surge quotes.
+- Standardized mixed date formats and kept **real observed trading days** (no forward/backward filling, avoiding synthetic zero-return days). Headline tests evaluate `gap ≤ 3` days (`81–90%` of returns); `gap ≤ 7` days is used for robustness.
+- Spatial routing additionally excludes `2` verified isolated `Madhugiri` Onion clerical errors (`₹10,000` on `2024-05-15`, `₹12,500` on `2024-05-22`).
+- **Tomato data-availability note:** Raw AGMARKNET Tomato quotes stop after `2023-11-06` across all `24` reporting states. Tomato is therefore treated as a **5-month 2023 surge case study**, and the live app suppresses its raw OLS output (whose 12-month calendar sinusoid overfits the 6-month window) in favor of a conservative `SELL NOW` fallback.
 
-## 🧠 Feature Engineering
-
-Features follow each commodity's perishability profile:
-
-| Commodity  | Type                             | Features                                               |
-| :--------- | :------------------------------- | :----------------------------------------------------- |
-| **Tomato** | Perishable (shelf-life 2–4 days) | Lag 1, Lag 2, Lag 3, 3-day moving average              |
-| **Onion**  | Storable                         | Lag 1, Lag 2, Lag 7, 7-day moving average, month index |
-| **Potato** | Cold-storage                     | Lag 1, Lag 2, Lag 7, 7-day moving average, month index |
+![Monthly Clean AGMARKNET Coverage](outputs/figures/fig1_data_coverage.png)
 
 ---
 
-## 🧪 Validation & Model Selection
+## Econometrics & Model Benchmark
 
-- **Validation:** 5-fold expanding-window time-series cross-validation (`TimeSeriesSplit`; initial training window 50%, test size 10% of the series per fold). The model is only ever trained on the past and tested on the future (no look-ahead leakage).
-- **Baseline:** Naive persistence (tomorrow = today).
-- **Candidates:** Linear Regression (OLS, no regularization), Random Forest, Gradient Boosting.
-- **Hyperparameter tuning:** Grid search inside the same time-series CV. Random Forest converged to 200 trees, depth 3, min split 10; Gradient Boosting converged to depth 2 with subsample 0.8 for every commodity (the shallowest, most regularized settings available).
-- **Significance:** Diebold-Mariano test against the naive baseline.
+### Diagnostics & Features
 
-### Benchmark Results (mean over 5 folds)
+- **Stationarity (ADF / KPSS):** Log-returns are stationary across storable series (Onion: `20/20` ADF, `0/20` KPSS; Potato: `13/13`, `0/13`; Tomato: `12/15`, `4/15`).
+- **Serial dependence (`LB(5)`):** White noise is rejected in `14/20` Onion and `12/13` Potato series, versus `2/15` for Tomato.
+- **Deployed Global OLS (full-rank 9 features):** `r_lag1`, `r_lag2`, `r_lag3`, `r_lag7`, `r_vol5` (trailing 5-observation return std dev), `month_sin`, `month_cos`, `dow_sin`, `dow_cos`. Collinear `r_mean3 = (r_lag1 + r_lag2 + r_lag3)/3` was dropped after confirming prediction equivalence (`max diff < 1e-14`). At serving time (`app/predict.py`), calendar terms use `latest_date + 1 day` to match the training target date.
 
-| Commodity  | Model                     | RMSE (₹/qtl) | MAE (₹/qtl) | MAPE (%)  | DM p-value              |
-| :--------- | :------------------------ | :----------- | :---------- | :-------- | :---------------------- |
-| **Onion**  | Naive Persistence         | 372.3        | 224.0       | 7.57      | n/a                     |
-|            | **Linear Regression**     | **332.0**    | **222.8**   | **7.40**  | **0.0010**              |
-|            | Random Forest (tuned)     | 381.5        | 273.5       | 8.82      | 0.783                   |
-|            | Gradient Boosting (tuned) | 408.1        | 310.9       | 9.80      | 1.000                   |
-| **Tomato** | Naive Persistence         | 395.0        | 306.1       | 39.01     | n/a                     |
-|            | **Linear Regression**     | **375.0**    | **279.6**   | **37.75** | 0.144 (not significant) |
-|            | Random Forest (tuned)     | 490.1        | 424.3       | 54.35     | 0.981                   |
-|            | Gradient Boosting (tuned) | 458.6        | 395.5       | 48.61     | 0.979                   |
-| **Potato** | Naive Persistence         | 410.2        | 289.0       | 12.87     | n/a                     |
-|            | **Linear Regression**     | **340.9**    | **242.0**   | **10.87** | **0.0006**              |
-|            | Random Forest (tuned)     | 368.6        | 277.6       | 12.03     | 0.062                   |
-|            | Gradient Boosting (tuned) | 356.5        | 265.9       | 11.49     | 0.060                   |
+### Out-of-Sample Log-Return RMSE (`gap ≤ 3` Headline)
 
-**RMSE reduction vs naive baseline:** Onion **10.8%**, Tomato **5.1%**, Potato **16.9%**.
+Two-sided Harvey–Leybourne–Newbold corrected Diebold–Mariano tests were run on date-averaged squared errors with **Holm–Bonferroni correction** across all 10 model pairs per crop.
 
-### Key Findings
+| Commodity  |       Sample        | Naive  | Weekly `TrueSN7` |  ARIMA   | **Global OLS** | LightGBM | Key Holm Result (`p < 0.05`)                                                    |
+| :--------- | :-----------------: | :----: | :--------------: | :------: | :------------: | :------: | :------------------------------------------------------------------------------ |
+| **Onion**  | `n=2,034` (`274` d) | 0.1282 |      0.2323      | 0.1166\* |  **0.1185\***  | 0.1200\* | OLS, ARIMA, LGBM beat Naive; OLS beats LGBM (`p=0.034`), ties ARIMA (`p=0.600`) |
+| **Potato** | `n=1,738` (`327` d) | 0.1229 |      0.1709      |  0.1091  |  **0.1101\***  | 0.1112\* | OLS (`p<0.0001`) & LGBM (`p=0.0001`) beat Naive; ARIMA ties (`p=0.108`)         |
+| **Tomato** |   `n=97` (`55` d)   | 0.2574 |      0.9887      |   tie    |      tie       |   tie    | All learned models tie Naive (`p_holm ≥ 0.865`, $R^2 \le 0$)                    |
 
-- **Simple beats complex:** A compact autoregressive Linear Regression achieved the lowest RMSE for all three commodities. Short, noisy agricultural price series (139–730 observations) favor low-capacity models; tuned ensembles kept selecting their shallowest settings, which indicates that extra complexity fits noise rather than structure.
-- **Onion:** High temporal persistence; the improvement over naive is statistically significant (p = 0.001), while Gradient Boosting is significantly worse.
-- **Tomato:** Improvement over naive is directionally positive but **not statistically significant** (p = 0.144), likely because of the small sample (139 observations). Both ensembles perform worse than naive.
-- **Potato:** Linear Regression is significantly better than naive (p < 0.001). Gradient Boosting falls just short of significance (p = 0.060).
+_\*Significantly beats Naive at Holm-corrected $p < 0.05$. Weekly-lag persistence (`TrueSN7`, price 7 trading days prior) loses to Naive in every crop ($p_{\text{holm}} < 0.0001$)._
 
-### Multi-Horizon Error (recursive forecasting, MAPE)
+![Model RMSE Comparison](outputs/figures/fig2_model_rmse_gap3.png)
 
-| Commodity | t+1    | t+7    |
-| :-------- | :----- | :----- |
-| Onion     | 7.48%  | 10.65% |
-| Potato    | 10.95% | 12.17% |
-| Tomato    | 38.84% | 65.04% |
+### Short-Lag Reversal & Signal Collapse
 
-Error stays modest for durable crops but compounds quickly for tomato, so the engine favors prompt liquidation for perishable lots.
+Using date-clustered standard errors on the full-rank 9-feature Global OLS:
+
+- **Onion** ($R^2 = 0.1476$): `r_lag1 = −0.3805` ($t=-14.16, p<0.0001$), `r_lag2 = −0.1455`, `r_lag3 = −0.0868`, `r_lag7 = −0.0251` ($p=0.191$). Annual cycle significant (month Wald $p<0.0001$); day-of-week insignificant ($p=0.892$).
+- **Potato** ($R^2 = 0.2055$): `r_lag1 = −0.4907` ($t=-15.43, p<0.0001$), `r_lag2 = −0.2914`, `r_lag3 = −0.1485`, `r_lag7 = +0.0168` ($p=0.442$). Month cycle marginal ($p=0.069$); day-of-week insignificant ($p=0.329$).
+- **Tomato** ($R^2 = 0.0801$): `r_lag1 = −0.1378` ($p=0.0007$), `intercept = +0.1996`, `month_sin = +0.2328` (12-month sinusoid overfits the 6-month window).
+- **Under a 1-day execution delay ($r_t \to r_{t+1}$):** `r_lag1` collapses by ~98% on Onion (`−0.0079`, $p=0.758$), ~86% on Potato (`−0.0693`, $p=0.014$, still untradable out-of-sample with $R^2 = -0.0057$), and ~51% on Tomato (`−0.0671`, $p=0.251$).
+
+![OLS Reversal Profile and Signal Collapse](outputs/figures/fig3_ols_reversal_profile.png)
 
 ---
 
-## ⚖️ Decision Support Logic
+## Net Holding Return (NHR) Decision Engine
 
-### 1. Sell / Wait Economic Rule
+$$\text{NHR} = (1 - f)\,(\hat{P}_{t+1} - P_t) - (s + \delta P_t)\,\Delta d$$
 
-$$\text{NHR} = (\hat{P}_{t+1} - P_t) - (C_{\text{storage}} + C_{\text{spoilage}})$$
+Decision rule: **WAIT** if $\text{NHR} > \theta$, otherwise **SELL NOW**. Parameters are unified across the backtest and live app (illustrative defaults, adjustable in the sidebar):
 
-Where:
+| Commodity  | Fixed Storage $s$ (₹/qtl/d) | Daily Shrinkage $\delta$ | Mandi Fee $f$ | Confidence Filter $\theta$ | Implied Mean Carry (₹/qtl/d) |
+| :--------- | :-------------------------: | :----------------------: | :-----------: | :------------------------: | :--------------------------: |
+| **Onion**  |             1.0             |           0.2%           |     1.5%      |            50.0            |             ~6.3             |
+| **Potato** |             1.0             |           0.2%           |     1.5%      |            50.0            |             ~6.2             |
+| **Tomato** |             2.0             |           2.0%           |     1.5%      |            50.0            |      ~23.0 _(med 19.2)_      |
 
-- $\hat{P}_{t+1}$ = predicted next-day modal price
-- $P_t$ = current regional modal price
-- $C_{\text{storage}} + C_{\text{spoilage}}$ = daily carrying and degradation cost per quintal
+### Backtest: Same-Day Upper Bound vs. Delayed Execution (Global OLS, `gap ≤ 3`)
 
-**Per-crop carrying cost (domain-calibrated):**
+| Commodity  | Always-Wait _(same-day / delayed)_ |   Same-Day OLS `θ=0` _(upper bound)_    |  Delayed OLS `θ=0` _(realistic)_  | Delayed OLS `θ=50` _(safeguard)_  |
+| :--------- | :--------------------------------: | :-------------------------------------: | :-------------------------------: | :-------------------------------: |
+| **Onion**  |         `+₹0.7` / `+₹0.9`          | **`+₹28.8`** (`wait 56.5%`, `p=0.0001`) | `+₹1.5` (`wait 53.8%`, `p=0.567`) | `−₹3.6` (`wait 2.9%`, `p=0.318`)  |
+| **Potato** |        `−₹12.6` / `−₹12.3`         | **`+₹24.7`** (`wait 52.7%`, `p<0.0001`) | `+₹2.4` (`wait 47.7%`, `p=0.581`) | `−₹3.4` (`wait 4.6%`, `p=0.112`)  |
+| **Tomato** |       `−₹68.3` / `−₹61.1`\*        |    `−₹0.7` (`wait 6.2%`, `p=0.593`)     | `−₹12.4` (`wait 3.1%`, `p=0.462`) | `−₹16.1` (`wait 1.0%`, `p=0.322`) |
 
-| Commodity             | ₹ / quintal / day |
-| :-------------------- | :---------------- |
-| Tomato (perishable)   | 18.0              |
-| Potato (cold storage) | 6.0               |
-| Onion (ventilated)    | 4.0               |
+_\*At `gap_next ≤ 7`, Tomato Always-Wait loses `−₹85.1/qtl` ($p=0.022$), driven by the post-surge Aug–Nov 2023 decline and assumed `2%/day` spoilage._
 
-**Directive:**
+**Downside risk & role of $\theta$:** Even in the same-day `θ = 0` upper bound, only `34.2%` (Onion) and `31.9%` (Potato) of `WAIT` calls finish positive—nearly half end flat (`48.1%` / `53.1%`), with average wins of `+₹279` / `+₹287`, average losses of `−₹67` / `−₹65`, and worst-case drops of `−₹1,328` (Onion) and `−₹2,769` (Potato). Because forecast RMSE is roughly `₹273–₹331/qtl`, **`θ = ₹50/qtl` acts as a confidence filter** to cut marginal waiting, not an error shield.
 
-- **WAIT:** when $\text{NHR} \ge \theta$
-- **SELL NOW:** when $\text{NHR} < \theta$
-
-**Risk buffer ($\theta = ₹50/\text{quintal}$):** approximately 2.5%–4.0% of nominal crop value. Holding is recommended only when the projected gain clearly exceeds carrying costs and model error, which prevents speculative storage on minor price noise.
-
-### 2. Mandi Recommendation with Net Realized Freight
-
-$$\text{Net Price} = \text{Modal Price} - (\text{Distance (km)} \times c)$$
-
-**Freight parameter ($c = ₹2.00/\text{km per quintal}$):** smallholders in Karnataka typically hire Light Commercial Vehicles carrying 15–20 quintals at ₹30–₹40/km:
-
-$$\frac{₹35/\text{km}}{17.5\text{ quintals}} \approx ₹2.00/\text{km/quintal}$$
-
-**Example:** From the Bengaluru–Ramanagara belt, Belgaum quotes ₹1,800/qtl but is 505 km away (freight ₹1,010/qtl), giving a net price of only ₹790/qtl. Ramanagara quotes ₹1,650/qtl at 15 km (freight ₹30/qtl), giving a net price of ₹1,620/qtl. Ranking by net price removes this illusory premium.
+![NHR Same-Day vs Delayed Execution](outputs/figures/fig4_nhr_sameday_vs_delayed.png)
 
 ---
 
-## ⚠️ Limitations
+## Same-Variety, Freight-Adjusted Spatial Routing
 
-- Tomato's improvement over the naive baseline is not statistically significant (small sample).
-- Forecasts are single-step (next-day); error grows with horizon, especially for tomato.
-- Storage, spoilage and freight costs are domain-calibrated estimates, not measured values.
-- Hyperparameters were tuned and models compared within the same cross-validation folds, with no separate final hold-out set.
+$$\text{NRP}_m = (1 - f)\,P_m - (c \cdot d_m) - s_{\text{switch}}$$
 
-## 🔭 Future Work
+`app/market.py` stores `66` hand-entered road distance keys from the Bengaluru–Ramanagara production centroid, mapping all `51` clean Karnataka markets with `0` fallbacks. Candidate yards must match the exact **`(Commodity, Variety)`** pair—for instance, on `2025-06-11`, mixed-variety logic recommends `Tumkur [Other]` (`₹2,800` gross) for Potato, whereas same-variety ranking sends `Potato` to `Malur` (`₹1,836` NRP at `c = ₹2.0`, `0%` fee) and `Local` to `Shimoga` (`₹2,210`).
 
-- Direct AGMARKNET API integration for automated data ingestion
-- Exogenous features such as satellite NDVI and gridded weather forecasts
-- Dynamic vehicle-routing module for multi-farmer load consolidation
+### Ex-Ante 3-Way Comparison (prior `1–7` d quotes, realized at true `c = ₹2.0/km/qtl`)
+
+| Config                                 | Commodity |  `n`  | Highest Nominal vs. Nearest |    **NRP vs. Nearest**     | **NRP vs. Highest Nominal** | Avg Trip (HiNom → NRP) |
+| :------------------------------------- | :-------- | :---: | :-------------------------: | :------------------------: | :-------------------------: | :--------------------: |
+| Baseline (`0%` fee, `₹0` sw)           | Onion     | 1,189 |          `+₹108.6`          | **`+₹147.2`** ($p<0.0001$) |  **`+₹38.6`** ($p<0.0001$)  |     `157 → 120 km`     |
+| Baseline (`0%` fee, `₹0` sw)           | Potato    | 1,117 |          `+₹82.8`           | **`+₹184.5`** ($p<0.0001$) | **`+₹101.8`** ($p<0.0001$)  |     `250 → 154 km`     |
+| Baseline (`0%` fee, `₹0` sw)           | Tomato    |  140  |          `+₹144.8`          | **`+₹231.2`** ($p=0.0061$) |  **`+₹86.4`** ($p=0.0176$)  |     `127 → 93 km`      |
+| Strict (`2.5×` filt, `1.5%`, `₹50` sw) | Onion     | 1,188 |          `+₹76.4`           | **`+₹121.7`** ($p<0.0001$) |  **`+₹45.4`** ($p<0.0001$)  |     `156 → 115 km`     |
+| Strict (`2.5×` filt, `1.5%`, `₹50` sw) | Potato    | 1,116 |          `+₹41.6`           | **`+₹162.3`** ($p<0.0001$) | **`+₹120.7`** ($p<0.0001$)  |     `249 → 146 km`     |
+| Strict (`2.5×` filt, `1.5%`, `₹50` sw) | Tomato    |  135  |          `+₹56.6`           | **`+₹160.0`** ($p=0.0439$) | **`+₹103.4`** ($p=0.0097$)  |     `126 → 88 km`      |
+
+On Baseline switched trips (`35.9%` / `41.9%` / `43.6%` of days), NRP averages `+₹409.9` (Onion, `81.0%` win), `+₹440.5` (Potato, `81.4%` win), and `+₹530.7` (Tomato, `63.9%` win). In the `c_assumed × c_true` misspecification grid (`1.5%` fee), chasing Highest Nominal (`c_assumed = 0`) turns negative at `c_true = ₹4.0/km/qtl` (`−₹64.6` Onion, `−₹261.8` Potato, `−₹36.4` Tomato), whereas ranking with `c_assumed = ₹2.0` stays positive across `c_true = ₹1.0–₹4.0`.
+
+![Spatial 3-Way Routing and Freight Grid](outputs/figures/fig5_spatial_3way_and_cgrid.png)
 
 ---
 
-## 📁 Project Structure
+## Limitations & Future Work
+
+- **Tomato window:** Covers only Jun–Nov 2023; post-surge decline and assumed `2%/day` spoilage drive the `SELL NOW` outcome, and the 12-month calendar term overfits 6 months of data.
+- **Illustrative cost & distance model:** Storage, spoilage, fee, and freight parameters are illustrative defaults. Road distances come from a single Bengaluru–Ramanagara centroid (hand-entered estimates) and exclude loading/unloading, minimum truckload size, and backhaul.
+- **Delayed-execution scope:** Tested on Global OLS only; delayed-execution backtests for ARIMA and LightGBM remain future work.
+- **Next steps:** Live intraday APMC/eNAM price feeds (to test real-time execution), GPS village-to-mandi routing with load consolidation, and exogenous weather/arrival-volume features.
+
+---
+
+## Project Structure
 
 ```text
 AI-Based-Decision-Support-System/
-│
 ├── app/
-│   ├── app.py                     # Streamlit web interface and dashboard
-│   ├── predict.py                 # Feature extraction and model inference
-│   └── market.py                  # APMC mandi ranking and freight-adjusted logic
-│
-├── Models/
-│   └── models/
-│       ├── onion_lr.pkl           # Linear Regression (OLS)
-│       ├── tomato_lr.pkl          # Linear Regression (OLS)
-│       ├── potato_lr.pkl          # Linear Regression (OLS)
-│       └── onion_model.h5         # Experimental LSTM baseline (not part of final system)
-│
-├── data/
-│   ├── Raw Data/
-│   │   └── Agriculture_price_dataset.csv     # Raw AGMARKNET dataset
-│   └── Processed Data/
-│       └── Karnataka_Processed.csv           # Cleaned Karnataka records
-│
-├── Notebooks/
-│   ├── 01_Data_Understanding.ipynb           # Exploratory data analysis
-│   ├── 02_Preprocessing.ipynb                # Outlier filtering and date formatting
-│   ├── 03_Model_Training.ipynb               # LSTM sequence modeling experiment
-│   ├── 04_Model_Comparison.ipynb             # Model benchmarking (LR, RF, GBDT)
-│   └── 05_Decision_Support_Engine.ipynb      # Decision rule and profit engine testing
-│
-├── requirements.txt                          # Python dependencies
-├── runtime.txt                               # Python runtime specification
-├── .gitignore
-└── README.md
+│   ├── app.py                        # Streamlit dashboard (mandi/variety selectors, timing warnings)
+│   ├── predict.py                    # Global OLS log-return inference (full-rank 9 features)
+│   └── market.py                     # Same-variety NRP routing (66 distance keys, 0 fallbacks)
+├── Models/models/
+│   ├── onion_ols_logret.joblib
+│   ├── potato_ols_logret.joblib
+│   ├── tomato_ols_logret.joblib
+│   └── ols_logret_metadata.json      # Features, cutoffs, cost defaults, data dates
+├── data/Processed Data/
+│   └── panel_clean.csv               # Cleaned Karnataka panel (12,902 rows, 51 markets)
+├── scripts/
+│   ├── build_panel.py                # Raw cleaning & audit pipeline
+│   ├── week1_diagnostics.py          # ADF, KPSS, and descriptive checks
+│   ├── week2_benchmark.py            # 5-fold expanding CV (Naive, ARIMA, OLS, LightGBM)
+│   ├── week3_nhr_backtest.py         # Same-day NHR backtest & cost sweep
+│   ├── week3_spatial_routing.py      # Ex-ante same-variety routing & freight sweep
+│   ├── pre_week4_checks.py           # TrueSN7, Holm DM-HLN, delayed execution, 2.5x filter
+│   ├── pre_week4_spatial_3way.py     # 3-way routing & c_assumed x c_true grid
+│   ├── week4_train_final_models.py   # Final 9-feature Global OLS fits & Wald tests
+│   └── week4_generate_figures.py     # Generates 300-DPI B&W figures in outputs/figures/
+├── tests/
+│   └── test_serving.py               # Verifies serving lags, r_vol5 & calendar terms match training
+├── outputs/figures/
+│   └── fig1..fig5_*.png              # Publication-ready IEEE grayscale figures
+├── requirements.txt                  # Minimal pinned runtime dependencies (5 packages)
+└── .gitignore                        # Excludes raw data, audit intermediates & legacy models
 ```
 
 ---
 
-## ⚙️ Installation & Local Execution
-
-### Prerequisites
-
-- Python 3.11+
-- Git
-
-### Setup Instructions
-
-1. **Clone the repository:**
+## Local Setup & Verification
 
 ```bash
-git clone https://github.com/nandan096/AI-Based-Decision-Support-System.git
+git clone [https://github.com/nandan096/AI-Based-Decision-Support-System.git](https://github.com/nandan096/AI-Based-Decision-Support-System.git)
 cd AI-Based-Decision-Support-System
-```
 
-2. **Create and activate a virtual environment:**
-
-```bash
 python -m venv venv
-# On Windows:
-venv\Scripts\activate
-# On macOS/Linux:
-source venv/bin/activate
-```
+# Windows: venv\Scripts\activate  |  macOS/Linux: source venv/bin/activate
 
-3. **Install dependencies:**
-
-```bash
 pip install -r requirements.txt
-```
-
-4. **Launch the Streamlit application:**
-
-```bash
 streamlit run app/app.py
 ```
 
----
+Verify train/serve feature parity:
 
-## 🛠 Tech Stack
+```bash
+python -c "import tests.test_serving as t; t.test_serving_features_match_training(); print('PASSED')"
+```
 
-- **Language:** Python 3.11
-- **Frontend / Deployment:** Streamlit, Streamlit Cloud
-- **Machine Learning:** Scikit-learn, Joblib
-- **Data Processing & Analytics:** Pandas, NumPy
-- **Visualization:** Matplotlib, Seaborn
-- **Experimental:** TensorFlow / Keras (LSTM baseline notebook)
+_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, and `matplotlib`, plus the raw AGMARKNET CSV placed under `data/Raw Data/`._
 
 ---
 
-## 📄 License
+## License
 
-This project is intended for educational and research purposes.
+Intended for educational and research purposes.

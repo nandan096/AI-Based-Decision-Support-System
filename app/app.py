@@ -154,10 +154,36 @@ series_df = crop_panel[
     (crop_panel["Market Name"] == sel_market) & (crop_panel["Variety"] == sel_variety)
 ].copy()
 
+quote = st.sidebar.number_input(
+    "What-if: today's quoted price (Rs/qtl, 0 = use archive)", min_value=0.0, value=0.0, step=50.0
+)
+if quote > 0:
+    _last = series_df.sort_values("Price Date").iloc[-1].copy()
+    _last["Price Date"] = pd.Timestamp(_last["Price Date"]) + pd.Timedelta(days=1)
+    _last["Modal_Price"] = float(quote)
+    series_df = pd.concat([series_df, _last.to_frame().T], ignore_index=True)
+    series_df["Modal_Price"] = series_df["Modal_Price"].astype(float)
+    series_df["Price Date"] = pd.to_datetime(series_df["Price Date"])
+    st.caption(
+        "What-if mode: your typed quote is used as the latest price. "
+        "This assumes you see this price before you commit to selling."
+    )
+
 res = predict_next_trading_day(series_df, crop)
 p_now = res["latest_price"]
 p_hat = res["pred_price"]
 dt_str = res["latest_date"].strftime("%Y-%m-%d")
+_age = (pd.Timestamp(crop_meta["data_latest_date"]) - res["latest_date"]).days
+if _age > 14:
+    st.warning(
+        f"This series' last quote is {_age} days older than the newest {crop} data "
+        f"({crop_meta['data_latest_date']}). Treat the forecast as a historical illustration."
+    )
+if crop != "Tomato" and res["last_gap_days"] > 7:
+    st.warning(
+        f"The prior trading gap in this series is {res['last_gap_days']} days (exceeds the 7-day "
+        "evaluation cutoff). Reversal-driven forecasts across long gaps may be distorted."
+    )
 
 delta_frac = delta_pct / 100.0
 fee_frac = fee_pct / 100.0

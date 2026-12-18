@@ -172,7 +172,7 @@ AI-Based-Decision-Support-System/
 ├── outputs/figures/
 │   └── fig1..fig5_*.png              # Publication-ready IEEE grayscale figures
 ├── requirements.txt                  # Minimal pinned runtime dependencies (5 packages)
-└── .gitignore                        # Excludes raw data, audit intermediates & legacy models
+└── .gitignore                        # Excludes venv, caches & the local legacy-model archive
 ```
 
 ---
@@ -197,7 +197,7 @@ pip install pytest
 python -m pytest -q tests
 ```
 
-_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, `matplotlib`, and `pytest`, plus the raw AGMARKNET dataset (`Agriculture_price_dataset.csv`, `737,392` rows, `2023-06-06` to `2025-06-11`, `M/D/YYYY` dates) placed under `data/Raw Data/`._
+_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, `matplotlib`, and `pytest`, plus the raw AGMARKNET dataset (`Agriculture_price_dataset.csv`, `737,392` rows, `2023-06-06` to `2025-06-11`, `M/D/YYYY` dates), already included under `data/Raw Data/` (public AGMARKNET data, Government of India)._
 
 ---
 

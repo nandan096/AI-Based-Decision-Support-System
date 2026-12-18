@@ -1,4 +1,4 @@
-# 🌾AI-Based Decision Support System for Agricultural Price Prediction and Market Recommendation
+# 🌾 AI-Based Decision Support System for Agricultural Price Prediction and Market Recommendation
 
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat&logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.59.1-FF4B4B?style=flat&logo=streamlit&logoColor=white)
@@ -14,7 +14,7 @@ A freight-aware decision support system for Karnataka APMC markets (mandis) cove
 
 ## Core Findings at a Glance
 
-1. **Short-term reversal, not inertia:** Across 5-fold expanding-window evaluation on log-returns, a compact **Global OLS** model is the only candidate that significantly beats Naive persistence on both Onion and Potato after Holm–Bonferroni correction, without being beaten by ARIMA or LightGBM. Its predictive power comes from **1-trading-day reversal** of noisy/sticky modal quotes (`r_lag1` = `−0.3805` Onion, `−0.4907` Potato), not weekly seasonality or price inertia.
+1. **Short-term reversal, not inertia:** Under 5-fold expanding-window evaluation on log-returns, **Global OLS** and **LightGBM** significantly beat Naive persistence on both Onion and Potato after Holm–Bonferroni correction (ARIMA only on Onion). OLS is not significantly beaten by any tested model and beats LightGBM on Onion (Holm _p_ = 0.034 at `gap ≤ 3`). Its skill comes from **1-trading-day reversal** of noisy modal quotes (`r_lag1` = `−0.3805` Onion, `−0.4907` Potato), not weekly seasonality or inertia.
 2. **Execution timing matters for sell/wait:** Under **same-day execution** (assuming the farmer sees $P_{t-1}$ before selling), OLS beats `Always-Sell` (`+₹28.8/qtl` Onion, `+₹24.7/qtl` Potato). Under **realistic delayed execution** (AGMARKNET publishes modal prices after auctions close, so `info ≤ t−1` trades $P_t \to P_{t+1}$), those gains collapse to statistical noise (`+₹1.5` and `+₹2.4/qtl`). With a `θ = ₹50/qtl` confidence filter, NHR behaves as a low-trigger safeguard (`2.9%` / `4.6%` / `1.0%` `WAIT`) rather than an active profit engine.
 3. **Variety-aware spatial routing holds up:** Matching exact `(Commodity, Variety)` pairs and ranking by Net Realized Price (NRP) using lagged `1–7` day quotes outperforms **both** the nearest mandi and the highest nominal quote—even under a `2.5×` outlier filter, `1.5%` mandi fee, and `₹50/qtl` per-trip switching surcharge (`+₹121.7` Onion, `+₹162.3` Potato, `+₹160.0` Tomato vs. Nearest).
 
@@ -24,12 +24,12 @@ A freight-aware decision support system for Karnataka APMC markets (mandis) cove
 
 Source data comes from **AGMARKNET** (`737,392` raw records across India), filtered to Karnataka and processed into `data/Processed Data/panel_clean.csv` via `scripts/build_panel.py`.
 
-| Scope                     |        Rows         |      Markets       | Series `(Commodity, Market, Variety)` | Coverage                              |
-| :------------------------ | :-----------------: | :----------------: | :-----------------------------------: | :------------------------------------ |
-| **Clean Panel (All)**     |       12,902        |     51 unique      |                  143                  | Jun 2023 – Jun 2025                   |
-| Onion (clean / forecast)  | 6,323 / 5,104 train | 43 / 15 qualifying |        20 forecast (`≥100` d)         | 2023-06-15 – 2025-06-11 (`562` dates) |
-| Potato (clean / forecast) | 5,172 / 4,215 train | 35 qualifying pool |        13 forecast (`≥100` d)         | through 2025-06-11 (`670` dates)      |
-| Tomato (clean / forecast) |  1,407 / 800 train  | 35 qualifying pool |         15 forecast (`≥50` d)         | ends **2023-11-06** (`130` dates)     |
+| Scope                 | Rows (clean / train) | Markets (clean / qualifying) | Series `(Commodity, Market, Variety)` | Post-Lag Training Window                  |
+| :-------------------- | :------------------: | :--------------------------: | :-----------------------------------: | :---------------------------------------- |
+| **Clean Panel (All)** |        12,902        |    51 unique / 23 unique     |        143 total / 48 forecast        | Clean panel: 2023-06-06 – 2025-06-11      |
+| Onion                 |    6,323 / 5,104     |      43 / 15 qualifying      |        20 forecast (`≥100` d)         | 2023-06-15 – 2025-06-11 (`562` dates)     |
+| Potato                |    5,172 / 4,215     |      35 / 12 qualifying      |        13 forecast (`≥100` d)         | 2023-06-15 – 2025-06-11 (`670` dates)     |
+| Tomato                |     1,407 / 800      |      35 / 15 qualifying      |         15 forecast (`≥50` d)         | 2023-06-14 – **2023-11-06** (`130` dates) |
 
 _Forecasting panel total (cutoff `Onion ≥ 100`, `Potato ≥ 100`, `Tomato ≥ 50` observed trading days): `10,801` rows, `48` series, `23` markets._
 
@@ -38,7 +38,7 @@ _Forecasting panel total (cutoff `Onion ≥ 100`, `Potato ≥ 100`, `Tomato ≥ 
 - Removed `38` records below `₹200/qtl` (unit-entry errors: `37` Shimoga, `1` Bagepalli) and `14` isolated `≥ 3×` price reversals, replacing an older global `₹8,000` cap that discarded valid surge quotes.
 - Standardized mixed date formats and kept **real observed trading days** (no forward/backward filling, avoiding synthetic zero-return days). Headline tests evaluate `gap ≤ 3` days (`81–90%` of returns); `gap ≤ 7` days is used for robustness.
 - Spatial routing additionally excludes `2` verified isolated `Madhugiri` Onion clerical errors (`₹10,000` on `2024-05-15`, `₹12,500` on `2024-05-22`).
-- **Tomato data-availability note:** Raw AGMARKNET Tomato quotes stop after `2023-11-06` across all `24` reporting states. Tomato is therefore treated as a **5-month 2023 surge case study**, and the live app suppresses its raw OLS output (whose 12-month calendar sinusoid overfits the 6-month window) in favor of a conservative `SELL NOW` fallback.
+- **Tomato data-availability note:** Raw AGMARKNET Tomato quotes stop after `2023-11-06` across all `24` reporting states. Tomato is therefore treated as a **5-month 2023 surge case study**, and the live app suppresses its raw OLS output (whose 12-month calendar sinusoid overfits the 5-month window) in favor of a conservative `SELL NOW` fallback.
 
 ![Monthly Clean AGMARKNET Coverage](outputs/figures/fig1_data_coverage.png)
 
@@ -48,9 +48,9 @@ _Forecasting panel total (cutoff `Onion ≥ 100`, `Potato ≥ 100`, `Tomato ≥ 
 
 ### Diagnostics & Features
 
-- **Stationarity (ADF / KPSS):** Log-returns are stationary across storable series (Onion: `20/20` ADF, `0/20` KPSS; Potato: `13/13`, `0/13`; Tomato: `12/15`, `4/15`).
+- **Stationarity (ADF / KPSS, p < 0.05):** Log-returns are stationary across storable series (Onion: `20/20` ADF, `0/20` KPSS; Potato: `13/13`, `0/13`; Tomato: `12/15`, `4/15`).
 - **Serial dependence (`LB(5)`):** White noise is rejected in `14/20` Onion and `12/13` Potato series, versus `2/15` for Tomato.
-- **Deployed Global OLS (full-rank 9 features):** `r_lag1`, `r_lag2`, `r_lag3`, `r_lag7`, `r_vol5` (trailing 5-observation return std dev), `month_sin`, `month_cos`, `dow_sin`, `dow_cos`. Collinear `r_mean3 = (r_lag1 + r_lag2 + r_lag3)/3` was dropped after confirming prediction equivalence (`max diff < 1e-14`). At serving time (`app/predict.py`), calendar terms use `latest_date + 1 day` to match the training target date.
+- **Deployed Global OLS (full-rank 9 features):** `r_lag1`, `r_lag2`, `r_lag3`, `r_lag7`, `r_vol5` (trailing 5-observation return std dev), `month_sin`, `month_cos`, `dow_sin`, `dow_cos`. Collinear `r_mean3 = (r_lag1 + r_lag2 + r_lag3)/3` was dropped after confirming prediction equivalence (`max diff < 1e-14`). At serving time (`app/predict.py`), calendar terms use `latest_date + 1 day` (an approximation of the next trading date) to match the training target date.
 
 ### Out-of-Sample Log-Return RMSE (`gap ≤ 3` Headline)
 
@@ -72,7 +72,7 @@ Using date-clustered standard errors on the full-rank 9-feature Global OLS:
 
 - **Onion** ($R^2 = 0.1476$): `r_lag1 = −0.3805` ($t=-14.16, p<0.0001$), `r_lag2 = −0.1455`, `r_lag3 = −0.0868`, `r_lag7 = −0.0251` ($p=0.191$). Annual cycle significant (month Wald $p<0.0001$); day-of-week insignificant ($p=0.892$).
 - **Potato** ($R^2 = 0.2055$): `r_lag1 = −0.4907` ($t=-15.43, p<0.0001$), `r_lag2 = −0.2914`, `r_lag3 = −0.1485`, `r_lag7 = +0.0168` ($p=0.442$). Month cycle marginal ($p=0.069$); day-of-week insignificant ($p=0.329$).
-- **Tomato** ($R^2 = 0.0801$): `r_lag1 = −0.1378` ($p=0.0007$), `intercept = +0.1996`, `month_sin = +0.2328` (12-month sinusoid overfits the 6-month window).
+- **Tomato** ($R^2 = 0.0801$): `r_lag1 = −0.1378` ($p=0.0007$), `intercept = +0.1996`, `month_sin = +0.2328` (12-month sinusoid overfits the 5-month window).
 - **Under a 1-day execution delay ($r_t \to r_{t+1}$):** `r_lag1` collapses by ~98% on Onion (`−0.0079`, $p=0.758$), ~86% on Potato (`−0.0693`, $p=0.014$, still untradable out-of-sample with $R^2 = -0.0057$), and ~51% on Tomato (`−0.0671`, $p=0.251$).
 
 ![OLS Reversal Profile and Signal Collapse](outputs/figures/fig3_ols_reversal_profile.png)
@@ -101,7 +101,7 @@ Decision rule: **WAIT** if $\text{NHR} > \theta$, otherwise **SELL NOW**. Parame
 
 _\*At `gap_next ≤ 7`, Tomato Always-Wait loses `−₹85.1/qtl` ($p=0.022$), driven by the post-surge Aug–Nov 2023 decline and assumed `2%/day` spoilage._
 
-**Downside risk & role of $\theta$:** Even in the same-day `θ = 0` upper bound, only `34.2%` (Onion) and `31.9%` (Potato) of `WAIT` calls finish positive—nearly half end flat (`48.1%` / `53.1%`), with average wins of `+₹279` / `+₹287`, average losses of `−₹67` / `−₹65`, and worst-case drops of `−₹1,328` (Onion) and `−₹2,769` (Potato). Because forecast RMSE is roughly `₹273–₹331/qtl`, **`θ = ₹50/qtl` acts as a confidence filter** to cut marginal waiting, not an error shield.
+**Downside risk & role of $\theta$:** Even in the same-day `θ = 0` upper bound, only `34.2%` (Onion) and `31.9%` (Potato) of `WAIT` calls finish positive—about half of `WAIT` calls saw zero price change (`48.1%` / `53.1%`, still incurring carrying cost). Average wins are `+₹279` / `+₹287`, average losses are `−₹67` / `−₹65`, and worst-case drops reach `−₹1,328` (Onion) and `−₹2,769` (Potato). Because Onion/Potato forecast RMSE is roughly `₹273–₹331/qtl`, **`θ = ₹50/qtl` acts as a confidence filter** to cut marginal waiting, not an error shield.
 
 ![NHR Same-Day vs Delayed Execution](outputs/figures/fig4_nhr_sameday_vs_delayed.png)
 
@@ -132,9 +132,12 @@ On Baseline switched trips (`35.9%` / `41.9%` / `43.6%` of days), NRP averages `
 
 ## Limitations & Future Work
 
-- **Tomato window:** Covers only Jun–Nov 2023; post-surge decline and assumed `2%/day` spoilage drive the `SELL NOW` outcome, and the 12-month calendar term overfits 6 months of data.
+- **Tomato window:** Covers only Jun–Nov 2023; post-surge decline and assumed `2%/day` spoilage drive the `SELL NOW` outcome, and the 12-month calendar term overfits 5 months of data.
 - **Illustrative cost & distance model:** Storage, spoilage, fee, and freight parameters are illustrative defaults. Road distances come from a single Bengaluru–Ramanagara centroid (hand-entered estimates) and exclude loading/unloading, minimum truckload size, and backhaul.
 - **Delayed-execution scope:** Tested on Global OLS only; delayed-execution backtests for ARIMA and LightGBM remain future work.
+- **Not a live feed:** Data ends on `2025-06-11` (`Tomato`: `2023-11-06`), so the app is a historical demonstration rather than a live pricing feed.
+- **Unstandardized variety labels:** Labels such as `"Local"` and `"Other"` are not grade-standardized across mandis, so exact-label matching reduces but does not eliminate quality mismatch.
+- **Quote-based routing:** Spatial gains rely on published modal quotes; arrival volumes, demand depth, and price impact are not modeled.
 - **Next steps:** Live intraday APMC/eNAM price feeds (to test real-time execution), GPS village-to-mandi routing with load consolidation, and exogenous weather/arrival-volume features.
 
 ---
@@ -177,7 +180,7 @@ AI-Based-Decision-Support-System/
 ## Local Setup & Verification
 
 ```bash
-git clone [https://github.com/nandan096/AI-Based-Decision-Support-System.git](https://github.com/nandan096/AI-Based-Decision-Support-System.git)
+git clone https://github.com/nandan096/AI-Based-Decision-Support-System.git
 cd AI-Based-Decision-Support-System
 
 python -m venv venv
@@ -190,10 +193,11 @@ streamlit run app/app.py
 Verify train/serve feature parity:
 
 ```bash
-python -c "import tests.test_serving as t; t.test_serving_features_match_training(); print('PASSED')"
+pip install pytest
+python -m pytest -q tests
 ```
 
-_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, and `matplotlib`, plus the raw AGMARKNET CSV placed under `data/Raw Data/`._
+_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, `matplotlib`, and `pytest`, plus the raw AGMARKNET CSV placed under `data/Raw Data/`._
 
 ---
 

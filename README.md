@@ -169,6 +169,8 @@ AI-Based-Decision-Support-System/
 │   └── week4_generate_figures.py     # Generates 300-DPI B&W figures in outputs/figures/
 ├── tests/
 │   └── test_serving.py               # Verifies serving lags, r_vol5 & calendar terms match training
+├── outputs/                          # Result tables (CSV) backing every README number
+├── legacy_notebooks/                 # Superseded first-version notebooks (not used for results)
 ├── outputs/figures/
 │   └── fig1..fig5_*.png              # Publication-ready IEEE grayscale figures
 ├── requirements.txt                  # Minimal pinned runtime dependencies (5 packages)

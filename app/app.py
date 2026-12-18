@@ -130,7 +130,7 @@ if crop == "Tomato":
         "**Stale Historical Window (Tomato):** Latest Karnataka Tomato record in this dataset is "
         f"**{crop_meta['data_latest_date']}** (5-month Jun–Nov 2023 surge window only). "
         "Out-of-sample, no learned model beat Naive persistence (R² ≤ 0), and the 12-month "
-        "calendar term overfits the 6-month window. Tomato defaults conservatively to **SELL NOW**."
+        "calendar term overfits the 5-month window. Tomato defaults conservatively to **SELL NOW**."
     )
 else:
     st.info(
@@ -247,7 +247,7 @@ with st.expander("Lot-Level Margin & Feature Diagnostics"):
             f"Suppressed diagnostic -- raw Tomato OLS output: ₹{p_hat:,.2f} "
             f"(r_hat = {res['r_hat']:+.4f}, unadjusted NHR = {fmt_rs(nhr, signed=True)}/qtl). "
             "Excluded from headline recommendation because the 12-month calendar term overfits "
-            "the 6-month Jun-Nov 2023 window."
+            "the 5-month Jun-Nov 2023 window."
         )
     today_rev = p_now * quantity
     today_margin = (p_now - production_cost) * quantity

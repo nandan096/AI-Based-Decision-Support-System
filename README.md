@@ -35,7 +35,7 @@ _Forecasting panel total (cutoff `Onion ≥ 100`, `Potato ≥ 100`, `Tomato ≥ 
 
 **Key cleaning rules:**
 
-- Removed `38` records below `₹200/qtl` (unit-entry errors: `37` Shimoga, `1` Bagepalli) and `14` isolated `≥ 3×` price reversals, replacing an older global `₹8,000` cap that discarded valid surge quotes.
+- Removed `38` records below `₹200/qtl` (`37` Shimoga `₹14–₹50` Rs/kg-style entries and `1` Bagepalli Tomato `₹150` quote on `2023-08-31`) and `14` isolated `≥ 3×` price reversals, replacing an older global `₹8,000` cap that discarded valid surge quotes.
 - Standardized mixed date formats and kept **real observed trading days** (no forward/backward filling, avoiding synthetic zero-return days). Headline tests evaluate `gap ≤ 3` days (`81–90%` of returns); `gap ≤ 7` days is used for robustness.
 - Spatial routing additionally excludes `2` verified isolated `Madhugiri` Onion clerical errors (`₹10,000` on `2024-05-15`, `₹12,500` on `2024-05-22`).
 - **Tomato data-availability note:** Raw AGMARKNET Tomato quotes stop after `2023-11-06` across all `24` reporting states. Tomato is therefore treated as a **5-month 2023 surge case study**, and the live app suppresses its raw OLS output (whose 12-month calendar sinusoid overfits the 5-month window) in favor of a conservative `SELL NOW` fallback.
@@ -124,7 +124,7 @@ $$\text{NRP}_m = (1 - f)\,P_m - (c \cdot d_m) - s_{\text{switch}}$$
 | Strict (`2.5×` filt, `1.5%`, `₹50` sw) | Potato    | 1,116 |          `+₹41.6`           | **`+₹162.3`** ($p<0.0001$) | **`+₹120.7`** ($p<0.0001$)  |     `249 → 146 km`     |
 | Strict (`2.5×` filt, `1.5%`, `₹50` sw) | Tomato    |  135  |          `+₹56.6`           | **`+₹160.0`** ($p=0.0439$) | **`+₹103.4`** ($p=0.0097$)  |     `126 → 88 km`      |
 
-On Baseline switched trips (`35.9%` / `41.9%` / `43.6%` of days), NRP averages `+₹409.9` (Onion, `81.0%` win), `+₹440.5` (Potato, `81.4%` win), and `+₹530.7` (Tomato, `63.9%` win). In the `c_assumed × c_true` misspecification grid (`1.5%` fee), chasing Highest Nominal (`c_assumed = 0`) turns negative at `c_true = ₹4.0/km/qtl` (`−₹64.6` Onion, `−₹261.8` Potato, `−₹36.4` Tomato), whereas ranking with `c_assumed = ₹2.0` stays positive across `c_true = ₹1.0–₹4.0`.
+On Baseline switched trips (`35.9%` / `41.9%` / `43.6%` of days), NRP averages `+₹409.9` (Onion, `81.0%` win), `+₹440.5` (Potato, `81.4%` win), and `+₹530.7` (Tomato, `63.9%` win). In the `c_assumed × c_true` misspecification grid (`1.5%` fee), chasing Highest Nominal (`c_assumed = 0`) turns negative for Potato already at `c_true = ₹3.0/km/qtl` (`−₹92.7`, `p < 0.0001`) and with negative point estimates for all three crops at `c_true = ₹4.0/km/qtl` (`−₹64.6` Onion, `p = 0.40`; `−₹261.8` Potato, `p < 0.0001`; `−₹36.4` Tomato, `p = 0.77`), whereas ranking with `c_assumed = ₹2.0` stays positive across `c_true = ₹1.0–₹4.0` (reaching `p = 0.107` for Tomato at `c_true = ₹4.0`).
 
 ![Spatial 3-Way Routing and Freight Grid](outputs/figures/fig5_spatial_3way_and_cgrid.png)
 
@@ -197,7 +197,7 @@ pip install pytest
 python -m pytest -q tests
 ```
 
-_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, `matplotlib`, and `pytest`, plus the raw AGMARKNET CSV placed under `data/Raw Data/`._
+_Note: `requirements.txt` contains only the 5 pinned runtime packages needed for deployment (`joblib==1.5.3`, `numpy==2.4.6`, `pandas==3.0.3`, `scikit-learn==1.6.1`, `streamlit==1.59.1`). Re-running the research scripts in `scripts/` additionally requires `statsmodels`, `lightgbm`, `scipy`, `matplotlib`, and `pytest`, plus the raw AGMARKNET dataset (`Agriculture_price_dataset.csv`, `737,392` rows, `2023-06-06` to `2025-06-11`, `M/D/YYYY` dates) placed under `data/Raw Data/`._
 
 ---
 

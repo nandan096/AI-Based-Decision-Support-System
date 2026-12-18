@@ -108,7 +108,7 @@ def predict_next_trading_day(series_df, crop):
         warnings.append(
             "Tomato data ends 2023-11-06 (5-month 2023 surge window). Out-of-sample, "
             "no learned model beat Naive persistence (R2 <= 0), and the 12-month "
-            "calendar sinusoid overfits the 6-month window."
+            "calendar sinusoid overfits the 5-month window."
         )
 
     return {

@@ -1,0 +1,1621 @@
+Commodity,Variety,Price Date,n_mkts,gross_spread,nrp_gain_vs_nearest,switched,best_nrp_mkt,nearest_mkt
+Onion,Local,2023-06-06,3,900.0,696.0,True,Bangarpet,Bangalore
+Onion,Local,2023-06-07,4,100.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-06-10,3,250.0,0.0,False,Chintamani,Chintamani
+Onion,Local,2023-06-12,3,450.0,190.0,True,Chintamani,Bangalore
+Onion,Local,2023-06-14,4,500.0,280.0,True,Chickkaballapura,Bangalore
+Onion,Local,2023-06-17,4,300.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-06-20,3,400.0,280.0,True,Chickkaballapura,Bangalore
+Onion,Local,2023-06-21,4,400.0,280.0,True,Chickkaballapura,Bangalore
+Onion,Local,2023-06-26,3,300.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-06-27,3,370.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-06-28,4,900.0,726.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-07-01,4,714.0,480.0,True,Chickkaballapura,Bangalore
+Onion,Local,2023-07-03,4,1400.0,596.0,True,Bangarpet,Bangalore
+Onion,Local,2023-07-05,4,800.0,426.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-07-12,3,600.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-07-18,3,600.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-07-25,3,600.0,326.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-07-26,3,400.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-08-02,4,900.0,726.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-08-09,4,500.0,226.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-09-12,3,1200.0,1040.0,True,Chintamani,Bangalore
+Onion,Local,2023-10-03,3,900.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-11,3,1300.0,204.0,True,Ranebennur,Channarayapatna
+Onion,Local,2023-10-16,3,800.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-18,3,1000.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-20,3,1300.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-21,4,1600.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-25,4,2780.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-27,3,3300.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-30,4,2700.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-10-31,3,2400.0,0.0,False,Chintamani,Chintamani
+Onion,Local,2023-11-02,4,2700.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-03,4,1700.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-04,3,1100.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-06,3,2400.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-07,3,2300.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-08,4,2300.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-15,4,2152.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-18,3,2600.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-11-22,3,1900.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-12-04,3,1400.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-12-07,3,1450.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2023-12-15,3,1200.0,1026.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-12-21,3,1923.0,1163.0,True,Chintamani,Bangalore
+Onion,Local,2023-12-27,3,800.0,26.0,True,Channarayapatna,Bangalore
+Onion,Local,2023-12-30,3,850.0,40.0,True,Chintamani,Bangalore
+Onion,Local,2024-01-03,3,900.0,180.0,True,Chickkaballapura,Bangalore
+Onion,Local,2024-01-05,3,600.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-01-06,3,600.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-01-08,3,550.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-01-09,3,900.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-01-10,3,450.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-01-19,3,1000.0,282.0,True,Tarikere,Bangalore
+Onion,Local,2024-01-20,3,1500.0,940.0,True,Chintamani,Bangalore
+Onion,Local,2024-02-08,3,1060.0,340.0,True,Chintamani,Bangalore
+Onion,Local,2024-02-27,3,950.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-02-29,3,1770.0,526.0,True,Channarayapatna,Bangalore
+Onion,Local,2024-03-02,4,1350.0,980.0,True,Chickkaballapura,Bangalore
+Onion,Local,2024-03-13,3,1180.0,526.0,True,Channarayapatna,Bangalore
+Onion,Local,2024-03-22,3,1300.0,726.0,True,Channarayapatna,Bangalore
+Onion,Local,2024-04-16,3,1320.0,426.0,True,Channarayapatna,Bangalore
+Onion,Local,2024-04-22,3,970.0,96.0,True,Bangarpet,Bangalore
+Onion,Local,2024-05-18,3,1980.0,620.0,True,Bangarpet,Channarayapatna
+Onion,Local,2024-05-23,4,1450.0,896.0,True,Bangarpet,Bangalore
+Onion,Local,2024-08-28,3,2500.0,1080.0,True,Chickkaballapura,Bangalore
+Onion,Local,2024-10-21,3,2057.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-10-22,3,2177.0,0.0,False,Bangalore,Bangalore
+Onion,Local,2024-12-02,3,2000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-06-06,9,900.0,386.0,True,Doddaballa Pur,Ramanagara
+Onion,Onion,2023-06-07,8,1350.0,558.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-06-08,10,1900.0,858.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-06-09,9,1150.0,358.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-06-12,9,1400.0,458.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-06-13,9,1700.0,858.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-06-14,9,1650.0,858.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-06-15,10,1300.0,546.0,True,Mandya,Bangalore
+Onion,Onion,2023-06-16,8,850.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-06-17,10,1200.0,330.0,True,Arakalgud,Bangalore
+Onion,Onion,2023-06-19,10,1200.0,402.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2023-06-20,9,1000.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-06-21,8,1650.0,902.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2023-06-22,9,1700.0,902.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2023-06-23,10,1650.0,902.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2023-06-24,3,1500.0,1212.0,True,Gowribidanoor,Chintamani
+Onion,Onion,2023-06-25,3,1200.0,962.0,True,Gowribidanoor,Chintamani
+Onion,Onion,2023-06-26,9,1700.0,1002.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2023-06-27,8,1200.0,626.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-06-28,8,1200.0,646.0,True,Mandya,Bangalore
+Onion,Onion,2023-06-29,3,750.0,712.0,True,Gowribidanoor,Chintamani
+Onion,Onion,2023-06-30,10,1150.0,626.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-01,6,1150.0,626.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-03,10,1150.0,126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-04,8,1150.0,126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-05,8,1000.0,126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-06,11,1000.0,346.0,True,Mandya,Bangalore
+Onion,Onion,2023-07-07,9,1100.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-08,5,600.0,0.0,False,Chintamani,Chintamani
+Onion,Onion,2023-07-10,10,1000.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2023-07-11,6,800.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2023-07-12,6,900.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-07-13,10,1300.0,1146.0,True,Mandya,Bangalore
+Onion,Onion,2023-07-14,8,750.0,290.0,True,Chintamani,Bangalore
+Onion,Onion,2023-07-15,8,1250.0,640.0,True,Arakalgud,Chintamani
+Onion,Onion,2023-07-17,8,750.0,290.0,True,Chintamani,Bangalore
+Onion,Onion,2023-07-18,7,889.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-19,7,1200.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2023-07-20,12,1350.0,746.0,True,Mandya,Bangalore
+Onion,Onion,2023-07-21,9,700.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-22,4,400.0,18.0,True,Bagepalli,Chintamani
+Onion,Onion,2023-07-24,12,800.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-25,6,700.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-26,7,950.0,646.0,True,Mandya,Bangalore
+Onion,Onion,2023-07-27,10,1350.0,540.0,True,Chintamani,Bangalore
+Onion,Onion,2023-07-28,9,731.0,426.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-07-30,3,400.0,140.0,True,Arakalgud,Chintamani
+Onion,Onion,2023-07-31,10,900.0,426.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-08-01,8,2130.0,1474.0,True,Kadur,Bangalore
+Onion,Onion,2023-08-02,5,612.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-03,8,1300.0,646.0,True,Mandya,Bangalore
+Onion,Onion,2023-08-04,8,1090.0,440.0,True,Chintamani,Bangalore
+Onion,Onion,2023-08-05,7,1090.0,440.0,True,Chintamani,Bangalore
+Onion,Onion,2023-08-07,10,1159.0,140.0,True,Chintamani,Bangalore
+Onion,Onion,2023-08-08,6,850.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-09,6,1300.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-10,7,1300.0,646.0,True,Mandya,Bangalore
+Onion,Onion,2023-08-11,7,1200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-14,7,1550.0,240.0,True,Shimoga,Chintamani
+Onion,Onion,2023-08-17,4,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-18,9,1900.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2023-08-19,5,1150.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-21,7,1350.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-22,5,1550.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-23,4,1250.0,158.0,True,Bagepalli,Bangalore
+Onion,Onion,2023-08-24,4,1800.0,0.0,False,Mandya,Mandya
+Onion,Onion,2023-08-25,4,1700.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-28,7,1600.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-08-29,6,1500.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2023-08-30,4,1500.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2023-08-31,7,1500.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2023-09-01,7,1400.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2023-09-02,4,1400.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2023-09-04,7,1700.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-05,4,1200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-06,3,1000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-07,3,200.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2023-09-08,9,1600.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-11,7,1600.0,340.0,True,Chintamani,Bangalore
+Onion,Onion,2023-09-12,4,1050.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-13,6,1300.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-14,8,1150.0,554.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2023-09-15,9,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-16,4,950.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-19,4,1200.0,540.0,True,Chintamani,Bangalore
+Onion,Onion,2023-09-20,4,950.0,354.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2023-09-21,3,850.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-09-22,4,900.0,86.0,True,Udupi,Doddaballa Pur
+Onion,Onion,2023-09-25,6,1200.0,368.0,True,Tumkur,Doddaballa Pur
+Onion,Onion,2023-09-26,5,1700.0,1414.0,True,Chintamani,Doddaballa Pur
+Onion,Onion,2023-09-27,4,1200.0,0.0,False,T. Narasipura,T. Narasipura
+Onion,Onion,2023-09-29,5,1400.0,0.0,False,Chintamani,Chintamani
+Onion,Onion,2023-09-30,5,900.0,0.0,False,Malur,Malur
+Onion,Onion,2023-10-03,7,1150.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-10-04,6,1534.0,740.0,True,Malur,Bangalore
+Onion,Onion,2023-10-05,8,1700.0,646.0,True,Mandya,Bangalore
+Onion,Onion,2023-10-06,6,1400.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2023-10-07,5,1400.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2023-10-09,5,1200.0,134.0,True,K.R. Pet,Bangalore
+Onion,Onion,2023-10-10,5,1450.0,154.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2023-10-11,7,1325.0,605.0,True,Malur,Doddaballa Pur
+Onion,Onion,2023-10-12,8,1700.0,0.0,False,Mandya,Mandya
+Onion,Onion,2023-10-13,7,1400.0,204.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2023-10-16,7,1450.0,280.0,True,Shimoga,Bangalore
+Onion,Onion,2023-10-17,7,1500.0,280.0,True,Shimoga,Bangalore
+Onion,Onion,2023-10-19,6,2400.0,380.0,True,Shimoga,Bangalore
+Onion,Onion,2023-10-20,7,2734.0,380.0,True,Shimoga,Bangalore
+Onion,Onion,2023-10-21,4,1300.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-10-25,7,2800.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-10-26,7,3200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-10-27,7,4450.0,1826.0,True,Channarayapatna,Bangalore
+Onion,Onion,2023-10-30,5,2300.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-10-31,3,2350.0,2290.0,True,Shimoga,Davangere
+Onion,Onion,2023-11-02,9,3150.0,926.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-03,7,3100.0,1426.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-04,5,2900.0,926.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-06,7,2708.0,614.0,True,Malur,Bangalore
+Onion,Onion,2023-11-07,8,3600.0,1426.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-08,7,3150.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-11-09,9,3100.0,1426.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-10,4,3300.0,1772.0,True,Udupi,Chintamani
+Onion,Onion,2023-11-15,6,2900.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-11-16,6,2300.0,1172.0,True,Udupi,Chintamani
+Onion,Onion,2023-11-17,8,3100.0,1126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-18,9,3150.0,386.0,True,Doddaballa Pur,Ramanagara
+Onion,Onion,2023-11-20,7,2350.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2023-11-21,7,2700.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2023-11-22,9,3700.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-11-23,9,2800.0,906.0,True,Malur,Bangalore
+Onion,Onion,2023-11-24,8,2800.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-11-27,7,5000.0,2126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-28,6,2500.0,926.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-11-29,5,3200.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-12-01,7,3334.0,946.0,True,Mandya,Bangalore
+Onion,Onion,2023-12-02,7,2917.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-12-04,9,3400.0,280.0,True,Shimoga,Bangalore
+Onion,Onion,2023-12-05,4,2000.0,30.0,True,Shimoga,Bangalore
+Onion,Onion,2023-12-06,8,2400.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-12-07,6,3000.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2023-12-08,6,3000.0,144.0,True,Tumkur,Bangalore
+Onion,Onion,2023-12-11,8,3000.0,1112.0,True,Udupi,Bangalore
+Onion,Onion,2023-12-12,6,2000.0,1112.0,True,Udupi,Bangalore
+Onion,Onion,2023-12-13,7,2000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-12-14,9,2300.0,1894.0,True,Tumkur,Bangalore
+Onion,Onion,2023-12-15,7,2250.0,730.0,True,Shimoga,Bangalore
+Onion,Onion,2023-12-16,6,1700.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2023-12-18,6,2750.0,804.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2023-12-19,6,2250.0,804.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2023-12-20,9,2310.0,704.0,True,Tumkur,Ramanagara
+Onion,Onion,2023-12-21,5,2350.0,730.0,True,Shimoga,Bangalore
+Onion,Onion,2023-12-22,6,2465.0,1471.0,True,Malur,Bangalore
+Onion,Onion,2023-12-26,8,1300.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2023-12-27,6,1500.0,922.0,True,K.R.Nagar,Bangalore
+Onion,Onion,2023-12-28,7,2100.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2023-12-29,7,1085.0,226.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2023-12-30,7,1650.0,1102.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2024-01-01,7,1350.0,30.0,True,Shimoga,Bangalore
+Onion,Onion,2024-01-02,7,1396.0,792.0,True,Malur,Bangalore
+Onion,Onion,2024-01-03,4,800.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2024-01-04,7,1300.0,30.0,True,Shimoga,Bangalore
+Onion,Onion,2024-01-05,6,1050.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2024-01-06,6,1000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-01-08,7,1040.0,144.0,True,Tumkur,Bangalore
+Onion,Onion,2024-01-09,7,1700.0,626.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2024-01-10,6,1750.0,834.0,True,K.R. Pet,Bangalore
+Onion,Onion,2024-01-11,3,550.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2024-01-16,4,1000.0,90.0,True,Shimoga,Davangere
+Onion,Onion,2024-01-17,4,1035.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-01-18,3,1500.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2024-01-19,4,800.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-01-20,4,890.0,544.0,True,Tumkur,Bangalore
+Onion,Onion,2024-01-22,7,980.0,474.0,True,Tumkur,Bangalore
+Onion,Onion,2024-01-23,6,935.0,180.0,True,Shimoga,Bangalore
+Onion,Onion,2024-01-24,6,1030.0,322.0,True,K.R.Nagar,Bangalore
+Onion,Onion,2024-01-25,4,1000.0,480.0,True,Shimoga,Bangalore
+Onion,Onion,2024-01-29,6,1500.0,540.0,True,Davangere,Bangalore
+Onion,Onion,2024-01-30,4,1205.0,240.0,True,Davangere,Bangalore
+Onion,Onion,2024-01-31,5,1050.0,0.0,False,Malur,Malur
+Onion,Onion,2024-02-01,6,1200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-02,7,1160.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-03,5,824.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-02-05,5,1100.0,340.0,True,Davangere,Arasikere
+Onion,Onion,2024-02-06,7,865.0,480.0,True,Malur,Doddaballa Pur
+Onion,Onion,2024-02-07,9,980.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-02-08,8,878.0,314.0,True,Malur,Bangalore
+Onion,Onion,2024-02-09,7,550.0,468.0,True,Tumkur,Doddaballa Pur
+Onion,Onion,2024-02-10,6,1200.0,90.0,True,Arakalgud,Chintamani
+Onion,Onion,2024-02-12,7,1060.0,0.0,False,Tumkur,Tumkur
+Onion,Onion,2024-02-13,3,880.0,0.0,False,Shimoga,Shimoga
+Onion,Onion,2024-02-14,6,1300.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-02-15,7,1200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-16,7,1010.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-17,5,990.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-19,8,1200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-20,6,1050.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-21,6,900.0,160.0,True,Bangalore,Ramanagara
+Onion,Onion,2024-02-22,8,1000.0,0.0,False,Chintamani,Chintamani
+Onion,Onion,2024-02-23,7,1502.0,0.0,False,Malur,Malur
+Onion,Onion,2024-02-26,9,1320.0,354.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2024-02-27,5,600.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-02-28,6,1180.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-02-29,6,1540.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-01,7,1335.0,240.0,True,Chintamani,Bangalore
+Onion,Onion,2024-03-02,7,850.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-04,8,900.0,126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2024-03-05,4,400.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-06,7,1550.0,180.0,True,Shimoga,Bangalore
+Onion,Onion,2024-03-07,7,1515.0,621.0,True,Malur,Bangalore
+Onion,Onion,2024-03-11,10,1303.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-03-12,5,1525.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2024-03-13,7,900.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-14,6,1215.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-15,6,1050.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-16,4,1210.0,0.0,False,Tumkur,Tumkur
+Onion,Onion,2024-03-18,5,1120.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-19,3,1210.0,432.0,True,Udupi,Shimoga
+Onion,Onion,2024-03-20,7,2000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-03-21,8,2040.0,612.0,True,Udupi,Bangalore
+Onion,Onion,2024-03-22,7,1990.0,612.0,True,Udupi,Bangalore
+Onion,Onion,2024-03-25,5,1800.0,612.0,True,Udupi,Bangalore
+Onion,Onion,2024-03-26,5,1980.0,612.0,True,Udupi,Bangalore
+Onion,Onion,2024-03-27,7,1000.0,122.0,True,K.R.Nagar,Bangalore
+Onion,Onion,2024-03-28,6,800.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-03-30,8,1010.0,6.0,True,Malur,Bangalore
+Onion,Onion,2024-04-01,5,870.0,540.0,True,Shimoga,Davangere
+Onion,Onion,2024-04-02,4,890.0,590.0,True,Shimoga,Davangere
+Onion,Onion,2024-04-03,6,1810.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-04-04,5,700.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2024-04-05,6,1100.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-04-06,6,1515.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-04-08,4,1100.0,872.0,True,Udupi,Davangere
+Onion,Onion,2024-04-15,6,1259.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-04-16,5,1275.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-04-17,9,940.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-04-18,8,930.0,22.0,True,K.R.Nagar,Bangalore
+Onion,Onion,2024-04-19,9,1000.0,138.0,True,Malur,Bangalore
+Onion,Onion,2024-04-20,5,900.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-04-22,7,1265.0,106.0,True,Malur,Bangalore
+Onion,Onion,2024-04-23,5,1300.0,126.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2024-04-24,7,1150.0,106.0,True,Malur,Bangalore
+Onion,Onion,2024-04-25,4,2440.0,1502.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2024-04-29,6,1400.0,2.0,True,Gowribidanoor,Bangalore
+Onion,Onion,2024-04-30,5,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-02,4,800.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-03,7,1810.0,1026.0,True,Channarayapatna,Bangalore
+Onion,Onion,2024-05-04,7,1220.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-06,5,1280.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-07,3,100.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-08,8,1050.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-05-09,5,1500.0,678.0,True,Shimoga,Gowribidanoor
+Onion,Onion,2024-05-13,9,1500.0,66.0,True,Malur,Ramanagara
+Onion,Onion,2024-05-14,5,1410.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-15,6,1625.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2024-05-16,7,1500.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2024-05-17,5,1225.0,42.0,True,Shimoga,Malur
+Onion,Onion,2024-05-18,5,1300.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-05-20,9,1400.0,80.0,True,Shimoga,Bangalore
+Onion,Onion,2024-05-21,6,1200.0,180.0,True,Shimoga,Bangalore
+Onion,Onion,2024-05-22,7,1370.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-05-23,5,1339.0,180.0,True,Shimoga,Bangalore
+Onion,Onion,2024-05-24,6,1100.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-05-27,5,1350.0,1040.0,True,Shimoga,Davangere
+Onion,Onion,2024-05-28,6,1230.0,180.0,True,Shimoga,Bangalore
+Onion,Onion,2024-05-29,7,1380.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-05-30,8,1440.0,6.0,True,Malur,Bangalore
+Onion,Onion,2024-05-31,7,1050.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-06-01,6,1250.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-06-03,7,1200.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-06-04,3,900.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-06-05,7,1620.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-06-06,9,1250.0,231.0,True,Malur,Bangalore
+Onion,Onion,2024-07-06,5,2100.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-07-08,8,1700.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-09,8,1500.0,31.0,True,Malur,Bangalore
+Onion,Onion,2024-07-10,5,1250.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-11,6,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-12,5,1371.0,477.0,True,Malur,Bangalore
+Onion,Onion,2024-07-15,6,1300.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-18,7,2000.0,1490.0,True,Udupi,K.R.Nagar
+Onion,Onion,2024-07-19,5,1800.0,312.0,True,Udupi,Bangalore
+Onion,Onion,2024-07-20,6,1750.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-07-22,6,2000.0,312.0,True,Udupi,Bangalore
+Onion,Onion,2024-07-23,5,1700.0,380.0,True,Shimoga,Bangalore
+Onion,Onion,2024-07-24,5,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-25,7,1900.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-26,6,1250.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-29,6,2000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-07-30,3,1200.0,1140.0,True,Shimoga,Davangere
+Onion,Onion,2024-07-31,6,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-01,7,2200.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2024-08-02,5,1450.0,477.0,True,Malur,Bangalore
+Onion,Onion,2024-08-03,5,1450.0,12.0,True,Udupi,Bangalore
+Onion,Onion,2024-08-05,6,1750.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2024-08-06,6,1450.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2024-08-07,4,1250.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-08-08,6,1700.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2024-08-09,5,1450.0,112.0,True,Udupi,Bangalore
+Onion,Onion,2024-08-12,7,1700.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-13,7,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-14,4,1500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-16,7,2400.0,280.0,True,Shimoga,Bangalore
+Onion,Onion,2024-08-17,3,1350.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-19,5,2500.0,780.0,True,Shimoga,Bangalore
+Onion,Onion,2024-08-20,4,2700.0,680.0,True,Shimoga,Bangalore
+Onion,Onion,2024-08-21,7,2200.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-08-22,7,2400.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-23,4,1225.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-08-26,5,2150.0,180.0,True,Shimoga,Arasikere
+Onion,Onion,2024-08-27,6,2350.0,130.0,True,Shimoga,Bangalore
+Onion,Onion,2024-08-28,7,2550.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-08-29,6,2680.0,530.0,True,Shimoga,Bangalore
+Onion,Onion,2024-08-30,5,3300.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-08-31,6,2400.0,0.0,False,Malur,Malur
+Onion,Onion,2024-09-02,5,2500.0,1354.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2024-09-03,3,2400.0,2340.0,True,Shimoga,Davangere
+Onion,Onion,2024-09-04,6,3400.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-09-05,4,3200.0,3140.0,True,Shimoga,Davangere
+Onion,Onion,2024-09-06,4,3200.0,1684.0,True,Shimoga,Bangarpet
+Onion,Onion,2024-09-09,9,3200.0,1480.0,True,Shimoga,Bangalore
+Onion,Onion,2024-09-10,6,3200.0,1480.0,True,Shimoga,Bangalore
+Onion,Onion,2024-09-11,5,2800.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-09-12,8,3000.0,1412.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-13,7,3000.0,1480.0,True,Shimoga,Bangalore
+Onion,Onion,2024-09-17,6,3200.0,1012.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-18,5,1500.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-09-19,8,3200.0,912.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-20,8,3600.0,912.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-21,6,3800.0,3100.0,True,Arasikere,Bangalore
+Onion,Onion,2024-09-23,8,2200.0,512.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-24,7,2200.0,512.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-25,7,1700.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-09-26,8,4600.0,1012.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-27,8,4700.0,1012.0,True,Udupi,Bangalore
+Onion,Onion,2024-09-30,9,3200.0,606.0,True,Udupi,Malur
+Onion,Onion,2024-10-01,6,3978.0,1812.0,True,Udupi,Bangalore
+Onion,Onion,2024-10-03,8,2871.0,726.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2024-10-04,7,3141.0,54.0,True,Shimoga,Doddaballa Pur
+Onion,Onion,2024-10-05,7,4000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-10-07,6,3000.0,612.0,True,Udupi,Bangalore
+Onion,Onion,2024-10-08,7,3000.0,512.0,True,Udupi,Bangalore
+Onion,Onion,2024-10-09,8,4558.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-10-10,7,2753.0,380.0,True,Shimoga,Bangalore
+Onion,Onion,2024-10-14,7,2948.0,312.0,True,Udupi,Bangalore
+Onion,Onion,2024-10-15,7,2000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-10-16,4,1800.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-10-18,6,1400.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-10-19,8,2200.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-10-21,6,1300.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-10-22,6,1900.0,480.0,True,Shimoga,Bangalore
+Onion,Onion,2024-10-23,4,2300.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-10-24,8,2500.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-10-25,7,2400.0,26.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2024-10-26,3,1100.0,0.0,False,Bangarpet,Bangarpet
+Onion,Onion,2024-10-28,3,1500.0,1440.0,True,Shimoga,Davangere
+Onion,Onion,2024-10-29,7,2600.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-10-30,3,1350.0,630.0,True,Shimoga,Bangalore
+Onion,Onion,2024-11-04,6,2500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-11-05,6,1600.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2024-11-06,6,2700.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-11-07,8,2800.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-11-08,8,2000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-11-11,4,3000.0,1540.0,True,Shimoga,Davangere
+Onion,Onion,2024-11-12,6,3900.0,2896.0,True,Udupi,Malur
+Onion,Onion,2024-11-13,5,5222.0,2272.0,True,Udupi,Ramanagara
+Onion,Onion,2024-11-14,7,6000.0,3472.0,True,Udupi,Chintamani
+Onion,Onion,2024-11-15,3,4500.0,4272.0,True,Udupi,Davangere
+Onion,Onion,2024-11-16,7,5000.0,4554.0,True,Udupi,Bagepalli
+Onion,Onion,2024-11-19,7,5364.0,3386.0,True,Udupi,Doddaballa Pur
+Onion,Onion,2024-11-20,6,3000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-11-25,3,1000.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Onion,Onion,2024-11-26,3,1000.0,772.0,True,Udupi,Davangere
+Onion,Onion,2024-11-27,3,2500.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-11-28,4,2000.0,1480.0,True,Bijapur,Davangere
+Onion,Onion,2024-12-02,5,2500.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-12-03,7,5000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2024-12-04,7,2500.0,460.0,True,Bangalore,Ramanagara
+Onion,Onion,2024-12-05,6,4000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2024-12-06,6,2700.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2025-02-06,5,2500.0,554.0,True,Udupi,Bagepalli
+Onion,Onion,2025-02-07,4,1500.0,316.0,True,Udupi,Bangarpet
+Onion,Onion,2025-02-10,7,2800.0,516.0,True,Udupi,Bangarpet
+Onion,Onion,2025-02-11,5,1300.0,96.0,True,Bangarpet,Bangalore
+Onion,Onion,2025-02-12,4,1300.0,622.0,True,Shimoga,Bagepalli
+Onion,Onion,2025-02-13,7,2000.0,96.0,True,Bangarpet,Bangalore
+Onion,Onion,2025-02-14,6,1000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2025-02-15,6,2600.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-02-17,5,2000.0,0.0,False,Bangalore,Bangalore
+Onion,Onion,2025-02-18,8,2800.0,726.0,True,Doddaballa Pur,Bangalore
+Onion,Onion,2025-02-19,6,1450.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-02-20,5,1500.0,296.0,True,Bangarpet,Bangalore
+Onion,Onion,2025-02-21,3,1550.0,280.0,True,Shimoga,Bangalore
+Onion,Onion,2025-02-24,3,400.0,0.0,False,Bangarpet,Bangarpet
+Onion,Onion,2025-02-27,5,1540.0,502.0,True,Bangarpet,Tumkur
+Onion,Onion,2025-02-28,5,1500.0,0.0,False,Malur,Malur
+Onion,Onion,2025-03-03,3,400.0,0.0,False,Bangarpet,Bangarpet
+Onion,Onion,2025-03-13,3,700.0,640.0,True,Shimoga,Davangere
+Onion,Onion,2025-03-14,3,100.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-03-15,3,700.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-03-17,3,900.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-03-18,4,200.0,0.0,False,Malur,Malur
+Onion,Onion,2025-03-19,4,1200.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-03-20,3,500.0,140.0,True,Shimoga,Davangere
+Onion,Onion,2025-03-24,3,500.0,140.0,True,Shimoga,Davangere
+Onion,Onion,2025-03-25,3,1250.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-03-26,3,1500.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-03-27,4,1500.0,788.0,True,Davangere,Gowribidanoor
+Onion,Onion,2025-03-28,3,1250.0,750.0,True,Davangere,Ramanagara
+Onion,Onion,2025-04-04,3,500.0,40.0,True,Shimoga,Davangere
+Onion,Onion,2025-04-05,3,400.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-04-07,3,400.0,40.0,True,Shimoga,Davangere
+Onion,Onion,2025-04-08,3,400.0,40.0,True,Shimoga,Davangere
+Onion,Onion,2025-04-09,3,100.0,40.0,True,Shimoga,Davangere
+Onion,Onion,2025-04-15,4,100.0,0.0,False,Malur,Malur
+Onion,Onion,2025-04-16,5,1200.0,594.0,True,K.R. Pet,Ramanagara
+Onion,Onion,2025-04-19,3,300.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-04-21,3,300.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-04-22,3,300.0,0.0,False,Davangere,Davangere
+Onion,Onion,2025-04-25,3,200.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-04-28,3,400.0,240.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-02,3,350.0,290.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-03,3,350.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-07,4,370.0,0.0,False,Chintamani,Chintamani
+Onion,Onion,2025-05-08,3,1320.0,0.0,False,K.R. Pet,K.R. Pet
+Onion,Onion,2025-05-09,3,360.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-12,3,400.0,320.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-13,4,1000.0,0.0,False,Malur,Malur
+Onion,Onion,2025-05-14,4,360.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-15,3,360.0,0.0,False,Gowribidanoor,Gowribidanoor
+Onion,Onion,2025-05-16,3,350.0,290.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-17,3,370.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-19,3,400.0,340.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-20,4,500.0,346.0,True,Shimoga,K.R. Pet
+Onion,Onion,2025-05-21,4,440.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-22,3,390.0,330.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-23,5,450.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-26,3,740.0,680.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-27,4,700.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-05-28,3,300.0,240.0,True,Shimoga,Davangere
+Onion,Onion,2025-05-30,4,700.0,274.0,True,Shimoga,Malur
+Onion,Onion,2025-06-02,3,700.0,640.0,True,Shimoga,Davangere
+Onion,Onion,2025-06-03,3,900.0,840.0,True,Shimoga,Davangere
+Onion,Onion,2025-06-04,4,1000.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-06-06,4,1400.0,0.0,False,Ramanagara,Ramanagara
+Onion,Onion,2025-06-09,3,800.0,740.0,True,Shimoga,Davangere
+Onion,Onion,2025-06-10,4,1500.0,0.0,False,Channarayapatna,Channarayapatna
+Onion,Onion,2025-06-11,3,200.0,0.0,False,Malur,Malur
+Onion,Other,2023-06-08,3,450.0,30.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-06-14,3,484.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-06-16,3,620.0,576.0,True,Mysore (Bandipalya),Tumkur
+Onion,Other,2023-06-22,3,800.0,306.0,True,Mysore (Bandipalya),Tumkur
+Onion,Other,2023-06-28,3,200.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-06-30,3,473.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-07-06,3,1026.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-07-12,3,352.0,132.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-07-14,3,352.0,16.0,True,Chikkamagalore,Kolar
+Onion,Other,2023-07-19,3,672.0,408.0,True,Chikkamagalore,Tumkur
+Onion,Other,2023-07-20,3,184.0,0.0,False,Kolar,Kolar
+Onion,Other,2023-07-26,3,723.0,503.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-07-27,3,700.0,0.0,False,Kolar,Kolar
+Onion,Other,2023-08-02,3,552.0,332.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-08-30,3,741.0,121.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-09-13,4,1288.0,468.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-09-20,4,1391.0,157.0,True,Chikkamagalore,Tumkur
+Onion,Other,2023-09-22,3,1411.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2023-10-04,3,937.0,717.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-10-18,3,1150.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-10-19,4,1193.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-11-03,3,2133.0,113.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-11-09,3,2380.0,1010.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-11-15,3,1488.0,268.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-11-17,3,2230.0,210.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-11-18,3,644.0,456.0,True,Mysore (Bandipalya),Tumkur
+Onion,Other,2023-11-22,3,1300.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2023-12-02,3,2746.0,1410.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-12-11,3,2712.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2023-12-13,3,1971.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2023-12-27,3,813.0,593.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2023-12-29,3,1114.0,1004.0,True,Hassan,Mysore (Bandipalya)
+Onion,Other,2024-01-05,3,637.0,490.0,True,Hassan,Mysore (Bandipalya)
+Onion,Other,2024-01-10,3,1193.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2024-01-24,4,1044.0,0.0,False,Kolar,Kolar
+Onion,Other,2024-02-15,3,623.0,513.0,True,Hassan,Mysore (Bandipalya)
+Onion,Other,2024-02-22,3,550.0,440.0,True,Hassan,Mysore (Bandipalya)
+Onion,Other,2024-02-27,3,450.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2024-03-13,3,1283.0,63.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-03-14,4,450.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2024-03-19,3,600.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2024-03-20,3,1002.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-03-27,3,984.0,64.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-04-17,3,900.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-04-18,3,620.0,300.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-04-19,3,512.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-04-24,3,752.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-05-03,3,559.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-05-08,3,561.0,41.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-05-15,3,861.0,241.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-05-16,3,620.0,300.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-05-22,3,694.0,174.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-05-23,3,464.0,354.0,True,Hassan,Mysore (Bandipalya)
+Onion,Other,2024-05-27,3,600.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-05-31,3,160.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-06-05,3,1100.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-07-18,3,1979.0,59.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-07-19,3,633.0,413.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-07-20,3,1668.0,48.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-07-24,3,1809.0,189.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-07-25,3,600.0,490.0,True,Hassan,Mysore (Bandipalya)
+Onion,Other,2024-07-26,3,734.0,214.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-08-01,3,1708.0,688.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-08-19,3,759.0,39.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-08-29,3,1008.0,88.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-09-10,3,1093.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-09-12,3,1700.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-09-17,3,1320.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-09-18,3,678.0,414.0,True,Chikkamagalore,Tumkur
+Onion,Other,2024-09-24,3,2000.0,580.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-09-25,3,1879.0,159.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-10-03,3,1904.0,1794.0,True,Chikkamagalore,Hassan
+Onion,Other,2024-10-04,3,3411.0,191.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-10-05,3,2776.0,0.0,False,Chikkamagalore,Chikkamagalore
+Onion,Other,2024-10-08,3,704.0,140.0,True,Chikkamagalore,Tumkur
+Onion,Other,2024-10-09,3,2201.0,244.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-10-21,3,2167.0,347.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-10-23,3,1888.0,368.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-10-26,3,2200.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-10-28,4,2359.0,139.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2024-10-29,4,2700.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-10-30,3,3121.0,0.0,False,Chikkamagalore,Chikkamagalore
+Onion,Other,2024-11-07,4,2085.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-11-13,3,1950.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-11-19,3,2700.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2024-12-05,3,2802.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2025-02-24,3,909.0,389.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2025-02-27,3,1325.0,405.0,True,Chikkamagalore,Mysore (Bandipalya)
+Onion,Other,2025-02-28,3,1105.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Onion,Other,2025-05-14,3,450.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2025-05-21,3,700.0,0.0,False,Tumkur,Tumkur
+Onion,Other,2025-06-10,3,1200.0,0.0,False,Tumkur,Tumkur
+Potato,Local,2023-06-06,3,350.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-07,4,300.0,126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-06-08,5,800.0,126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-06-09,5,500.0,26.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-06-10,5,1000.0,850.0,True,Arakalgud,Chickkaballapura
+Potato,Local,2023-06-12,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-13,4,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-14,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-15,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-16,7,900.0,366.0,True,Kolar,Bangalore
+Potato,Local,2023-06-17,5,1250.0,630.0,True,Arakalgud,Bangalore
+Potato,Local,2023-06-19,5,400.0,126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-06-20,4,650.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-21,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-22,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-23,5,900.0,630.0,True,Arakalgud,Bangalore
+Potato,Local,2023-06-24,4,500.0,446.0,True,Channarayapatna,Chickkaballapura
+Potato,Local,2023-06-26,4,1400.0,1266.0,True,Kolar,Bangalore
+Potato,Local,2023-06-27,4,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-28,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-06-30,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-01,5,1000.0,530.0,True,Arakalgud,Bangalore
+Potato,Local,2023-07-03,6,1250.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-07-04,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-05,3,0.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-06,4,350.0,90.0,True,Chintamani,Bangalore
+Potato,Local,2023-07-07,6,550.0,90.0,True,Chintamani,Bangalore
+Potato,Local,2023-07-08,4,1500.0,1446.0,True,Channarayapatna,Chickkaballapura
+Potato,Local,2023-07-10,3,700.0,340.0,True,Shimoga,Chintamani
+Potato,Local,2023-07-12,3,200.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-13,5,3200.0,2680.0,True,Shimoga,Bangalore
+Potato,Local,2023-07-14,5,1300.0,1126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-07-15,4,1200.0,1146.0,True,Channarayapatna,Chickkaballapura
+Potato,Local,2023-07-17,5,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-18,4,2700.0,2566.0,True,Kolar,Bangalore
+Potato,Local,2023-07-20,3,200.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-21,4,900.0,740.0,True,Chintamani,Bangalore
+Potato,Local,2023-07-22,3,200.0,60.0,True,Chintamani,Chickkaballapura
+Potato,Local,2023-07-24,4,400.0,240.0,True,Chintamani,Bangalore
+Potato,Local,2023-07-25,3,400.0,240.0,True,Chintamani,Bangalore
+Potato,Local,2023-07-26,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-07-27,5,1000.0,540.0,True,Chintamani,Bangalore
+Potato,Local,2023-07-28,5,1500.0,1166.0,True,Kolar,Bangalore
+Potato,Local,2023-07-30,3,300.0,274.0,True,Chintamani,Kolar
+Potato,Local,2023-07-31,5,800.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-01,6,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-02,6,1300.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-08-03,5,200.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-04,4,600.0,140.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-05,3,200.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-07,5,700.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-08,3,100.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-09,6,1300.0,726.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-08-10,4,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-11,5,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-12,4,700.0,560.0,True,Chintamani,Chickkaballapura
+Potato,Local,2023-08-17,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-18,4,900.0,540.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-19,3,300.0,140.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-21,4,200.0,40.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-22,3,200.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-23,4,1300.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-08-24,3,500.0,374.0,True,Chintamani,Kolar
+Potato,Local,2023-08-28,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-08-29,4,500.0,40.0,True,Chintamani,Bangalore
+Potato,Local,2023-08-30,6,1300.0,1126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-08-31,5,1300.0,1126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-09-01,6,1300.0,1126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-09-04,5,700.0,240.0,True,Chintamani,Bangalore
+Potato,Local,2023-09-05,5,700.0,540.0,True,Chintamani,Bangalore
+Potato,Local,2023-09-06,5,1300.0,180.0,True,Chickkaballapura,Bangalore
+Potato,Local,2023-09-08,6,800.0,540.0,True,Chintamani,Bangalore
+Potato,Local,2023-09-09,3,400.0,260.0,True,Chintamani,Chickkaballapura
+Potato,Local,2023-09-11,4,1000.0,840.0,True,Chintamani,Bangalore
+Potato,Local,2023-09-12,5,1500.0,1326.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-09-13,6,1000.0,280.0,True,Chickkaballapura,Bangalore
+Potato,Local,2023-09-14,3,200.0,0.0,False,Chintamani,Chintamani
+Potato,Local,2023-09-15,4,700.0,180.0,True,Shimoga,Bangalore
+Potato,Local,2023-09-19,5,1300.0,940.0,True,Chintamani,Bangalore
+Potato,Local,2023-09-20,3,500.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2023-09-21,5,800.0,240.0,True,Chintamani,Bangalore
+Potato,Local,2023-09-26,3,1200.0,0.0,False,Chintamani,Chintamani
+Potato,Local,2023-09-27,3,400.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2023-10-03,5,800.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-04,4,600.0,166.0,True,Kolar,Bangalore
+Potato,Local,2023-10-05,4,600.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-06,5,600.0,440.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-07,4,600.0,440.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-09,3,500.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-10,4,600.0,474.0,True,Chintamani,Kolar
+Potato,Local,2023-10-11,5,1300.0,1046.0,True,Channarayapatna,Chickkaballapura
+Potato,Local,2023-10-12,4,700.0,174.0,True,Chintamani,Kolar
+Potato,Local,2023-10-13,3,700.0,0.0,False,Chintamani,Chintamani
+Potato,Local,2023-10-16,6,1800.0,1126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-10-17,5,1300.0,1126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-10-19,5,1000.0,840.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-20,6,3000.0,2060.0,True,Belgaum,Bangalore
+Potato,Local,2023-10-21,3,1000.0,840.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-25,4,1000.0,480.0,True,Shimoga,Bangalore
+Potato,Local,2023-10-26,7,1190.0,440.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-27,5,600.0,440.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-30,5,1000.0,440.0,True,Chintamani,Bangalore
+Potato,Local,2023-10-31,4,800.0,774.0,True,Chintamani,Kolar
+Potato,Local,2023-11-02,4,900.0,740.0,True,Chintamani,Bangalore
+Potato,Local,2023-11-03,4,450.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-11-04,4,400.0,180.0,True,Chickkaballapura,Bangalore
+Potato,Local,2023-11-06,5,1200.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2023-11-07,5,800.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2023-11-08,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-11-09,5,550.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-11-10,4,300.0,274.0,True,Chintamani,Kolar
+Potato,Local,2023-11-14,3,550.0,24.0,True,Chintamani,Kolar
+Potato,Local,2023-11-15,6,1800.0,626.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-11-16,5,1500.0,1486.0,True,Channarayapatna,Chintamani
+Potato,Local,2023-11-17,3,450.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-11-18,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-11-20,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-11-21,5,1000.0,366.0,True,Kolar,Bangalore
+Potato,Local,2023-11-22,4,600.0,96.0,True,Bangarpet,Bangalore
+Potato,Local,2023-11-23,3,500.0,140.0,True,Chintamani,Bangalore
+Potato,Local,2023-11-24,4,600.0,214.0,True,Shimoga,Kolar
+Potato,Local,2023-11-27,3,600.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2023-11-28,6,600.0,126.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-11-29,3,600.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2023-12-01,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-02,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-04,6,800.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2023-12-05,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-06,6,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-07,5,550.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-08,3,450.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-11,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-12,4,550.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-13,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-14,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-15,4,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-19,3,300.0,0.0,False,Kolar,Kolar
+Potato,Local,2023-12-20,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-21,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-22,5,1000.0,90.0,True,Chintamani,Bangalore
+Potato,Local,2023-12-25,3,1600.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2023-12-26,6,1050.0,676.0,True,Channarayapatna,Bangalore
+Potato,Local,2023-12-27,6,900.0,166.0,True,Kolar,Bangalore
+Potato,Local,2023-12-28,3,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-29,3,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2023-12-30,4,850.0,340.0,True,Chintamani,Bangalore
+Potato,Local,2024-01-02,4,1350.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-01-03,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-04,3,200.0,66.0,True,Kolar,Bangalore
+Potato,Local,2024-01-05,3,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-06,4,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-08,5,1100.0,180.0,True,Shimoga,Bangalore
+Potato,Local,2024-01-09,3,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-10,3,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-11,3,1100.0,540.0,True,Shimoga,Chintamani
+Potato,Local,2024-01-17,3,1000.0,986.0,True,Kolar,Chickkaballapura
+Potato,Local,2024-01-19,3,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-22,3,800.0,626.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-01-23,3,1000.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-01-24,4,900.0,380.0,True,Shimoga,Bangalore
+Potato,Local,2024-01-25,3,1000.0,380.0,True,Shimoga,Bangalore
+Potato,Local,2024-01-29,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-30,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-01-31,4,900.0,300.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-02-01,3,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-02,3,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-03,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-05,4,800.0,214.0,True,Shimoga,Kolar
+Potato,Local,2024-02-06,3,300.0,274.0,True,Chintamani,Kolar
+Potato,Local,2024-02-07,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-08,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-09,4,800.0,114.0,True,Shimoga,Kolar
+Potato,Local,2024-02-10,3,200.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-02-13,3,600.0,214.0,True,Shimoga,Kolar
+Potato,Local,2024-02-14,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-15,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-16,6,1350.0,576.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-02-19,5,1300.0,726.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-02-20,5,800.0,240.0,True,Chintamani,Bangalore
+Potato,Local,2024-02-21,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-22,3,600.0,240.0,True,Shimoga,Chintamani
+Potato,Local,2024-02-23,3,800.0,414.0,True,Shimoga,Kolar
+Potato,Local,2024-02-27,5,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-02-28,5,750.0,576.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-02-29,5,1000.0,726.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-03-01,4,700.0,180.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-02,3,200.0,80.0,True,Chickkaballapura,Bangalore
+Potato,Local,2024-03-04,4,700.0,180.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-05,4,1300.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-03-06,5,700.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-07,3,100.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-03-11,4,900.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-12,4,1100.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-13,5,1100.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-14,4,1400.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-03-15,4,900.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-18,3,600.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-19,3,600.0,214.0,True,Shimoga,Kolar
+Potato,Local,2024-03-20,5,800.0,180.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-21,5,1300.0,926.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-03-22,4,1300.0,826.0,True,Channarayapatna,Bangalore
+Potato,Local,2024-03-26,3,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-03-27,3,600.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-28,4,900.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-03-30,4,700.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-04-02,3,900.0,514.0,True,Shimoga,Kolar
+Potato,Local,2024-04-03,5,1300.0,646.0,True,Channarayapatna,Chickkaballapura
+Potato,Local,2024-04-04,3,900.0,514.0,True,Shimoga,Kolar
+Potato,Local,2024-04-05,3,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-06,3,1550.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-04-15,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-16,3,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-17,6,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-18,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-19,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-23,3,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-24,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-04-29,3,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-02,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-03,3,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-04,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-06,3,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-07,3,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-08,7,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-09,3,600.0,114.0,True,Shimoga,Kolar
+Potato,Local,2024-05-13,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-15,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-16,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-18,3,700.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-05-20,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-21,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-22,6,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-23,3,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-24,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-25,3,200.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-05-27,3,1300.0,914.0,True,Shimoga,Kolar
+Potato,Local,2024-05-28,3,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-29,6,1200.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-30,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-05-31,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-01,5,2500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-03,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-04,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-05,4,1300.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-06-06,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-07,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-10,6,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-11,3,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-12,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-13,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-14,4,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-15,3,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-18,4,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-19,5,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-20,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-21,5,750.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-24,6,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-25,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-26,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-27,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-06-28,6,1300.0,126.0,True,Doddaballa Pur,Bangalore
+Potato,Local,2024-06-29,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-01,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-02,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-03,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-04,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-05,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-06,4,400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-08,3,1200.0,126.0,True,Doddaballa Pur,Bangalore
+Potato,Local,2024-07-09,5,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-10,5,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-11,5,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-12,4,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-15,4,900.0,100.0,True,Arasikere,Bangalore
+Potato,Local,2024-07-16,3,1500.0,1114.0,True,Shimoga,Kolar
+Potato,Local,2024-07-19,4,1400.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-20,4,1700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-22,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-23,4,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-24,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-25,4,2100.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-26,5,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-07-29,6,3500.0,1918.0,True,Hoskote,Bangalore
+Potato,Local,2024-07-30,3,2000.0,1614.0,True,Shimoga,Kolar
+Potato,Local,2024-07-31,4,1750.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-08-01,4,1750.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-08-02,4,2050.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-08-03,3,4200.0,3200.0,True,Arasikere,Bangalore
+Potato,Local,2024-08-05,4,1750.0,30.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-06,3,1000.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-07,4,2100.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-08,4,2100.0,1180.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-09,5,2900.0,2218.0,True,Hoskote,Bangalore
+Potato,Local,2024-08-12,5,2100.0,1180.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-13,4,2050.0,1130.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-14,5,1750.0,1130.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-16,4,1700.0,1180.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-17,3,800.0,680.0,True,Chickkaballapura,Bangalore
+Potato,Local,2024-08-19,6,2300.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-20,4,2700.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-21,5,1800.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-22,4,2100.0,1280.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-23,4,2000.0,1280.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-26,4,1800.0,1414.0,True,Shimoga,Kolar
+Potato,Local,2024-08-27,6,1750.0,1230.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-28,5,2050.0,1230.0,True,Shimoga,Bangalore
+Potato,Local,2024-08-29,4,1750.0,1230.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-02,4,2450.0,4.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2024-09-03,3,2050.0,1664.0,True,Shimoga,Kolar
+Potato,Local,2024-09-05,3,2050.0,1664.0,True,Shimoga,Kolar
+Potato,Local,2024-09-06,4,2500.0,900.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-09-09,6,2050.0,430.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-10,5,2250.0,430.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-11,3,850.0,330.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-12,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-09-13,4,950.0,330.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-17,4,1250.0,330.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-18,5,2350.0,830.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-19,4,1350.0,830.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-20,6,2050.0,830.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-21,5,800.0,326.0,True,Doddaballa Pur,Bangalore
+Potato,Local,2024-09-23,4,1500.0,426.0,True,Doddaballa Pur,Bangalore
+Potato,Local,2024-09-24,6,1800.0,980.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-25,5,2050.0,930.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-26,4,800.0,426.0,True,Doddaballa Pur,Bangalore
+Potato,Local,2024-09-27,5,1500.0,980.0,True,Shimoga,Bangalore
+Potato,Local,2024-09-30,6,1500.0,980.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-01,3,950.0,230.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-02,3,1000.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-10-03,4,800.0,280.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-04,4,1000.0,554.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2024-10-05,3,700.0,204.0,True,Chickkaballapura,Doddaballa Pur
+Potato,Local,2024-10-07,3,750.0,230.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-08,4,750.0,380.0,True,Chickkaballapura,Bangalore
+Potato,Local,2024-10-09,4,1700.0,180.0,True,Chickkaballapura,Bangalore
+Potato,Local,2024-10-10,4,1800.0,280.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-14,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-10-15,5,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-10-16,4,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-10-18,6,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-10-19,4,1500.0,900.0,True,Arasikere,Bangalore
+Potato,Local,2024-10-21,6,1800.0,680.0,True,Chickkaballapura,Bangalore
+Potato,Local,2024-10-22,5,1750.0,230.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-23,3,300.0,0.0,False,Chickkaballapura,Chickkaballapura
+Potato,Local,2024-10-24,4,1000.0,280.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-25,6,950.0,280.0,True,Chickkaballapura,Bangalore
+Potato,Local,2024-10-28,4,1250.0,730.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-29,4,1200.0,680.0,True,Shimoga,Bangalore
+Potato,Local,2024-10-30,3,1900.0,680.0,True,Shimoga,Bangalore
+Potato,Local,2024-11-04,4,950.0,430.0,True,Shimoga,Bangalore
+Potato,Local,2024-11-05,6,1750.0,504.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2024-11-06,5,1250.0,504.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2024-11-07,5,1500.0,480.0,True,Shimoga,Bangalore
+Potato,Local,2024-11-08,5,1250.0,430.0,True,Shimoga,Bangalore
+Potato,Local,2024-11-11,5,1250.0,350.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-11-12,3,1300.0,900.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-11-13,4,1000.0,486.0,True,Kolar,Chickkaballapura
+Potato,Local,2024-11-14,3,500.0,174.0,True,Chintamani,Kolar
+Potato,Local,2024-11-15,4,1350.0,350.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-11-19,6,900.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Potato,Local,2024-11-20,4,1250.0,504.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2024-11-25,4,700.0,254.0,True,Chickkaballapura,Doddaballa Pur
+Potato,Local,2024-11-26,4,1150.0,750.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-11-27,3,1150.0,750.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-12-02,3,1350.0,330.0,True,Shimoga,Bangalore
+Potato,Local,2024-12-03,5,1350.0,330.0,True,Shimoga,Bangalore
+Potato,Local,2024-12-04,6,1700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-12-06,5,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-12-07,6,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2024-12-09,6,1200.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Potato,Local,2024-12-12,5,1900.0,1462.0,True,Shimoga,Hoskote
+Potato,Local,2024-12-13,4,1400.0,500.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-12-16,5,3000.0,1600.0,True,Arasikere,Bangalore
+Potato,Local,2024-12-17,5,1700.0,80.0,True,Shimoga,Bangalore
+Potato,Local,2024-12-18,3,1700.0,1300.0,True,Shimoga,Chickkaballapura
+Potato,Local,2024-12-19,5,1700.0,126.0,True,Doddaballa Pur,Bangalore
+Potato,Local,2024-12-20,7,1800.0,1280.0,True,Shimoga,Bangalore
+Potato,Local,2024-12-21,4,500.0,100.0,True,Arasikere,Bangalore
+Potato,Local,2024-12-23,4,1700.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2024-12-30,6,1700.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2024-12-31,5,1700.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-01,4,1700.0,480.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-02,5,1700.0,480.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-03,4,1700.0,480.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-04,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2025-01-06,4,1700.0,380.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-07,4,1700.0,380.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-10,4,1800.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-15,3,1300.0,280.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-16,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2025-01-17,5,1200.0,180.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-18,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Local,2025-01-20,5,1500.0,480.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-21,4,1500.0,280.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-22,6,1500.0,280.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-24,4,1300.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-27,5,1500.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-28,3,1500.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-29,4,1500.0,780.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-30,3,1800.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2025-01-31,5,1600.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-01,4,700.0,320.0,True,Arasikere,Chickkaballapura
+Potato,Local,2025-02-03,4,1500.0,1100.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-02-04,5,1600.0,1080.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-05,3,1700.0,1100.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-02-07,5,1700.0,1100.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-02-10,3,1300.0,984.0,True,Shimoga,Bangarpet
+Potato,Local,2025-02-11,6,1800.0,1180.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-12,3,1700.0,1300.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-02-13,3,1900.0,1380.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-14,6,2400.0,1380.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-15,4,500.0,100.0,True,Arasikere,Bangalore
+Potato,Local,2025-02-17,5,2000.0,1380.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-18,6,2000.0,1480.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-19,3,2000.0,1480.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-20,3,2000.0,1480.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-21,5,2200.0,1480.0,True,Shimoga,Bangalore
+Potato,Local,2025-02-24,3,1900.0,1500.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-02-25,3,2100.0,1714.0,True,Shimoga,Kolar
+Potato,Local,2025-02-27,3,1700.0,1184.0,True,Shimoga,Bangarpet
+Potato,Local,2025-02-28,4,2000.0,1600.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-03-14,3,1300.0,700.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-03-21,3,1300.0,900.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-04-03,3,1600.0,1214.0,True,Shimoga,Kolar
+Potato,Local,2025-04-04,3,1500.0,1100.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-04-07,4,1600.0,654.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2025-04-15,3,1500.0,1000.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-04-22,3,1400.0,654.0,True,Shimoga,Doddaballa Pur
+Potato,Local,2025-04-23,3,1500.0,900.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-04-24,3,1200.0,814.0,True,Shimoga,Kolar
+Potato,Local,2025-04-25,3,1400.0,1000.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-04-28,3,1200.0,800.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-05-06,3,1400.0,800.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-05-07,3,1100.0,700.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-05-27,3,1000.0,600.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-05-30,3,1100.0,600.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-06-02,3,900.0,500.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-06-04,3,800.0,414.0,True,Shimoga,Kolar
+Potato,Local,2025-06-06,3,800.0,400.0,True,Shimoga,Chickkaballapura
+Potato,Local,2025-06-10,3,1000.0,600.0,True,Shimoga,Chickkaballapura
+Potato,Other,2023-09-20,3,456.0,0.0,False,Tumkur,Tumkur
+Potato,Other,2023-09-30,3,700.0,692.0,True,T. Narasipura,Mulabagilu
+Potato,Other,2024-01-20,3,800.0,0.0,False,Tumkur,Tumkur
+Potato,Other,2024-02-09,3,186.0,0.0,False,Tumkur,Tumkur
+Potato,Potato,2023-06-06,8,1000.0,458.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-07,9,1657.0,858.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-08,7,1450.0,858.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-09,7,1000.0,508.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-10,3,800.0,340.0,True,Hospet,Mysore (Bandipalya)
+Potato,Potato,2023-06-12,7,1450.0,1058.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-13,6,1500.0,1058.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-14,8,1500.0,758.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-15,7,1150.0,1046.0,True,Mandya,Bangalore
+Potato,Potato,2023-06-16,6,500.0,58.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-17,6,700.0,358.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-19,5,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-06-20,7,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-06-21,7,800.0,258.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-22,7,1300.0,946.0,True,Mandya,Bangalore
+Potato,Potato,2023-06-23,7,1051.0,358.0,True,Bagepalli,Bangalore
+Potato,Potato,2023-06-24,3,200.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2023-06-26,5,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-06-27,7,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-06-28,9,1450.0,946.0,True,Mandya,Bangalore
+Potato,Potato,2023-06-30,6,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-01,6,800.0,350.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-07-03,4,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-04,6,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-05,7,842.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-06,6,1200.0,946.0,True,Mandya,Bangalore
+Potato,Potato,2023-07-07,5,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-10,4,900.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2023-07-11,5,400.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2023-07-12,8,690.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-07-13,6,1600.0,1546.0,True,Mandya,Bangalore
+Potato,Potato,2023-07-14,5,500.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-07-15,5,400.0,0.0,False,Bagepalli,Bagepalli
+Potato,Potato,2023-07-17,4,550.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-18,6,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-19,4,655.0,0.0,False,Bagepalli,Bagepalli
+Potato,Potato,2023-07-20,8,2030.0,1446.0,True,Mandya,Bangalore
+Potato,Potato,2023-07-21,6,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-24,8,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-25,7,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-26,7,1440.0,846.0,True,Mandya,Bangalore
+Potato,Potato,2023-07-27,7,1052.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-28,7,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-07-31,7,3250.0,2270.0,True,Koppal,Bangalore
+Potato,Potato,2023-08-01,7,3150.0,2170.0,True,Koppal,Bangalore
+Potato,Potato,2023-08-02,8,781.0,25.0,True,Kadur,Bangalore
+Potato,Potato,2023-08-03,6,1100.0,746.0,True,Mandya,Bangalore
+Potato,Potato,2023-08-04,7,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-05,5,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-07,5,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-08,6,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-09,6,871.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-10,6,1100.0,746.0,True,Mandya,Bangalore
+Potato,Potato,2023-08-11,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-12,3,450.0,0.0,False,Bagepalli,Bagepalli
+Potato,Potato,2023-08-14,4,700.0,54.0,True,Udupi,Bagepalli
+Potato,Potato,2023-08-16,3,436.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2023-08-17,4,450.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-18,6,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-19,6,700.0,306.0,True,Malur,Bangalore
+Potato,Potato,2023-08-21,4,850.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-22,6,350.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-23,4,150.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-24,4,1558.0,0.0,False,Mandya,Mandya
+Potato,Potato,2023-08-25,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-28,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-29,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-30,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-08-31,6,1219.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-01,7,1517.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-02,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-04,4,950.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-05,4,650.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-06,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-08,5,550.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-11,3,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-12,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-13,5,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-14,4,750.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-09-15,6,800.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-09-16,4,800.0,40.0,True,Davangere,Bangalore
+Potato,Potato,2023-09-19,3,830.0,636.0,True,Malur,Bangalore
+Potato,Potato,2023-09-20,5,1575.0,0.0,False,Malur,Malur
+Potato,Potato,2023-09-21,4,850.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-09-22,4,1476.0,0.0,False,Malur,Malur
+Potato,Potato,2023-09-26,3,650.0,72.0,True,Udupi,Davangere
+Potato,Potato,2023-09-30,3,550.0,172.0,True,Udupi,Davangere
+Potato,Potato,2023-10-03,6,2530.0,1336.0,True,Malur,Bangalore
+Potato,Potato,2023-10-04,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-05,7,1978.0,646.0,True,Mandya,Bangalore
+Potato,Potato,2023-10-06,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-07,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-10,4,667.0,267.0,True,Davangere,Hassan
+Potato,Potato,2023-10-11,3,350.0,0.0,False,Hassan,Hassan
+Potato,Potato,2023-10-12,6,1908.0,546.0,True,Malur,Mandya
+Potato,Potato,2023-10-13,3,600.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-10-16,3,650.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-17,5,650.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-18,5,250.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-19,5,850.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-20,5,950.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-10-21,6,1736.0,692.0,True,Malur,Bangalore
+Potato,Potato,2023-10-25,4,1000.0,340.0,True,Davangere,Bangalore
+Potato,Potato,2023-10-26,7,1803.0,1509.0,True,Malur,Bangalore
+Potato,Potato,2023-10-27,5,1619.0,1525.0,True,Malur,Bangalore
+Potato,Potato,2023-10-30,5,1612.0,1518.0,True,Malur,Bangalore
+Potato,Potato,2023-10-31,4,800.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-11-02,5,800.0,240.0,True,Davangere,Bangalore
+Potato,Potato,2023-11-03,8,1364.0,858.0,True,Nanjangud,Bangalore
+Potato,Potato,2023-11-04,6,1680.0,1436.0,True,Malur,Bangalore
+Potato,Potato,2023-11-06,3,1214.0,858.0,True,Nanjangud,Bangalore
+Potato,Potato,2023-11-07,5,822.0,516.0,True,Nanjangud,Bangalore
+Potato,Potato,2023-11-08,5,1100.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-11-09,5,805.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-10,3,650.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-11-15,6,1299.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-16,4,1700.0,1080.0,True,Koppal,Davangere
+Potato,Potato,2023-11-17,5,550.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-18,7,1299.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-11-20,4,1430.0,1236.0,True,Malur,Bangalore
+Potato,Potato,2023-11-21,4,425.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-22,6,1100.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-11-23,5,550.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-24,3,500.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-11-27,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-28,3,350.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-11-29,4,750.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-12-01,6,750.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-02,6,800.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-12-04,4,550.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-12-05,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-06,5,900.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-12-07,4,100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-08,4,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-11,3,350.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-12,4,650.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-13,5,1650.0,550.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-12-14,5,502.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-15,5,1550.0,950.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2023-12-16,3,600.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-12-19,3,400.0,0.0,False,Davangere,Davangere
+Potato,Potato,2023-12-20,5,900.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2023-12-21,3,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-22,3,780.0,374.0,True,Nanjangud,Bangalore
+Potato,Potato,2023-12-26,4,350.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-27,5,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-28,5,1238.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-29,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2023-12-30,5,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-01,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-02,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-03,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-04,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-05,5,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-06,6,1100.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-01-08,3,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-09,6,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-10,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-11,3,819.0,0.0,False,Hassan,Hassan
+Potato,Potato,2024-01-16,3,246.0,0.0,False,Hassan,Hassan
+Potato,Potato,2024-01-17,3,500.0,300.0,True,Davangere,Hassan
+Potato,Potato,2024-01-19,4,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-20,4,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-22,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-23,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-24,5,1095.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-01-30,3,249.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-02-02,5,500.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-02-03,5,800.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-02-06,3,700.0,472.0,True,Udupi,Davangere
+Potato,Potato,2024-02-07,4,860.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-02-08,5,800.0,240.0,True,Hassan,Bangalore
+Potato,Potato,2024-02-09,3,500.0,272.0,True,Udupi,Davangere
+Potato,Potato,2024-02-13,3,700.0,472.0,True,Udupi,Davangere
+Potato,Potato,2024-02-14,4,450.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-02-15,5,700.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-02-16,5,700.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-02-17,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-02-19,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-02-20,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-02-21,4,417.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-02-22,4,900.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-02-23,3,900.0,672.0,True,Udupi,Davangere
+Potato,Potato,2024-02-27,4,900.0,250.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-02-28,4,800.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-02-29,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-01,5,700.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-03-02,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-04,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-05,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-06,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-07,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-11,4,400.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-03-12,5,600.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-03-13,5,1005.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-14,5,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-15,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-16,3,600.0,372.0,True,Udupi,Davangere
+Potato,Potato,2024-03-18,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-19,3,400.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-03-20,6,1900.0,812.0,True,Udupi,Bangalore
+Potato,Potato,2024-03-21,3,1500.0,812.0,True,Udupi,Bangalore
+Potato,Potato,2024-03-22,4,1500.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-03-26,5,1400.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-03-27,5,750.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-03-28,3,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-03-30,7,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-01,3,750.0,140.0,True,Hubli (Amaragol),Mysore (Bandipalya)
+Potato,Potato,2024-04-02,3,700.0,472.0,True,Udupi,Davangere
+Potato,Potato,2024-04-03,3,1900.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-04-04,3,900.0,0.0,False,Malur,Malur
+Potato,Potato,2024-04-05,5,1200.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-04-06,5,1750.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-04-15,3,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-16,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-17,7,1700.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-04-18,6,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-19,7,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-20,5,1200.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-04-22,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-23,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-24,5,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-25,3,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-29,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-04-30,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-02,4,1535.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-03,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-04,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-06,4,400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-07,3,500.0,250.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-05-08,6,1600.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-05-13,3,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-14,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-15,6,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-16,6,1200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-17,5,1100.0,790.0,True,Hassan,Mysore (Bandipalya)
+Potato,Potato,2024-05-18,4,700.0,162.0,True,Udupi,Mysore (Bandipalya)
+Potato,Potato,2024-05-20,3,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-21,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-22,5,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-23,5,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-24,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-27,5,900.0,221.0,True,K.R.Nagar,Mysore (Bandipalya)
+Potato,Potato,2024-05-28,5,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-29,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-05-30,6,1000.0,106.0,True,Malur,Bangalore
+Potato,Potato,2024-05-31,6,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-01,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-03,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-04,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-05,4,1000.0,572.0,True,Udupi,Hassan
+Potato,Potato,2024-06-06,5,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-07,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-10,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-11,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-12,4,1107.0,513.0,True,Malur,Bangalore
+Potato,Potato,2024-06-13,3,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-14,3,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-15,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-18,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-06-19,6,1500.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-20,6,1500.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-21,7,1600.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-06-24,4,900.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-25,5,1100.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-26,5,2600.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-27,5,1800.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-28,6,1800.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-06-29,5,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-01,4,1600.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-02,6,1800.0,712.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-03,5,1100.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-04,3,700.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-05,6,1700.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-06,6,1000.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-07-08,3,700.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-09,5,1100.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-07-10,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-11,5,1100.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-07-12,5,1966.0,1272.0,True,Malur,Bangalore
+Potato,Potato,2024-07-15,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-16,3,900.0,672.0,True,Udupi,Davangere
+Potato,Potato,2024-07-18,5,2800.0,462.0,True,Udupi,Mysore (Bandipalya)
+Potato,Potato,2024-07-19,6,2200.0,512.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-20,5,600.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-07-22,3,1300.0,312.0,True,Udupi,Bangalore
+Potato,Potato,2024-07-23,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-24,6,1700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-25,5,1200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-26,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-29,4,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-07-30,3,550.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-07-31,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-01,4,1200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-02,4,1200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-03,4,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-05,3,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-06,4,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-07,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-08,4,1600.0,312.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-09,5,1600.0,312.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-10,3,700.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-08-12,4,1600.0,312.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-13,5,1600.0,312.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-14,4,600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-16,3,650.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-17,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-20,4,1700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-21,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-22,5,1600.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-23,3,700.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-27,4,1800.0,12.0,True,Udupi,Bangalore
+Potato,Potato,2024-08-28,6,2300.0,506.0,True,Malur,Bangalore
+Potato,Potato,2024-08-29,4,1100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-08-30,3,1000.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-08-31,5,1500.0,0.0,False,Malur,Malur
+Potato,Potato,2024-09-04,4,1800.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-09-05,4,2000.0,1572.0,True,Udupi,Hassan
+Potato,Potato,2024-09-06,3,1966.0,0.0,False,Malur,Malur
+Potato,Potato,2024-09-09,3,1100.0,412.0,True,Udupi,Bangalore
+Potato,Potato,2024-09-10,4,1600.0,412.0,True,Udupi,Bangalore
+Potato,Potato,2024-09-11,5,1600.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-09-12,4,2200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-13,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-17,5,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-18,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-19,7,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-20,5,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-21,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-23,4,700.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-09-24,5,1300.0,112.0,True,Udupi,Bangalore
+Potato,Potato,2024-09-25,5,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-26,4,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-09-27,6,2400.0,206.0,True,Malur,Bangalore
+Potato,Potato,2024-09-30,5,800.0,206.0,True,Malur,Bangalore
+Potato,Potato,2024-10-01,4,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-03,5,2100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-04,5,1100.0,666.0,True,Hassan,Mysore (Bandipalya)
+Potato,Potato,2024-10-05,6,2000.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-10-07,3,200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-08,3,750.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-09,5,1600.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-10,3,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-14,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-15,6,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-16,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-10-18,4,1800.0,412.0,True,Udupi,Bangalore
+Potato,Potato,2024-10-19,3,1000.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-10-21,4,1100.0,412.0,True,Udupi,Bangalore
+Potato,Potato,2024-10-22,4,1800.0,412.0,True,Udupi,Bangalore
+Potato,Potato,2024-10-24,5,1800.0,412.0,True,Udupi,Bangalore
+Potato,Potato,2024-10-25,4,1000.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2024-10-26,3,500.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-10-28,5,2100.0,312.0,True,Udupi,Bangalore
+Potato,Potato,2024-10-29,6,1500.0,606.0,True,Malur,Bangalore
+Potato,Potato,2024-10-30,3,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-11-04,3,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-11-05,3,900.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2024-11-06,5,2000.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-11-07,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-11-08,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-11-12,4,1300.0,254.0,True,Udupi,Bagepalli
+Potato,Potato,2024-11-13,4,1700.0,762.0,True,Udupi,Mysore (Bandipalya)
+Potato,Potato,2024-11-14,4,1700.0,654.0,True,Udupi,Bagepalli
+Potato,Potato,2024-11-16,4,1700.0,554.0,True,Udupi,Bagepalli
+Potato,Potato,2024-11-20,3,600.0,0.0,False,Bagepalli,Bagepalli
+Potato,Potato,2024-11-26,3,1100.0,872.0,True,Udupi,Davangere
+Potato,Potato,2024-11-27,3,2200.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2024-12-03,4,1800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-04,7,3200.0,1160.0,True,Bangalore,Ramanagara
+Potato,Potato,2024-12-05,4,1325.0,0.0,False,Malur,Malur
+Potato,Potato,2024-12-06,4,3100.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-07,6,3200.0,1360.0,True,Bangalore,Ramanagara
+Potato,Potato,2024-12-09,4,300.0,0.0,False,Nanjangud,Nanjangud
+Potato,Potato,2024-12-10,3,900.0,672.0,True,Udupi,Davangere
+Potato,Potato,2024-12-12,3,800.0,500.0,True,Hubli (Amaragol),Davangere
+Potato,Potato,2024-12-16,4,3200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-17,4,3200.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-18,3,2700.0,2272.0,True,Udupi,Davangere
+Potato,Potato,2024-12-19,6,3750.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-20,6,2850.0,1612.0,True,Udupi,Bangalore
+Potato,Potato,2024-12-21,7,1733.0,687.0,True,Nanjangud,Ramanagara
+Potato,Potato,2024-12-23,4,2500.0,1512.0,True,Udupi,Bangalore
+Potato,Potato,2024-12-24,3,300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-30,5,1550.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2024-12-31,6,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-01,6,1550.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-02,5,1500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-03,5,1733.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-04,4,1700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-06,4,1803.0,297.0,True,Nanjangud,Bangalore
+Potato,Potato,2025-01-07,4,1400.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-09,4,1333.0,627.0,True,Nanjangud,Bangalore
+Potato,Potato,2025-01-10,6,2567.0,1461.0,True,Nanjangud,Bangalore
+Potato,Potato,2025-01-13,3,1100.0,0.0,False,Nanjangud,Nanjangud
+Potato,Potato,2025-01-15,6,2000.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-01-16,4,1000.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-17,3,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-18,7,1333.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-01-21,4,800.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-22,6,700.0,50.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2025-01-23,4,1300.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-24,4,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-27,5,700.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-28,7,1100.0,258.0,True,Bagepalli,Bangalore
+Potato,Potato,2025-01-29,5,500.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-01-30,7,1200.0,684.0,True,Malur,Bangalore
+Potato,Potato,2025-01-31,6,1100.0,450.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2025-02-01,3,450.0,0.0,False,Mysore (Bandipalya),Mysore (Bandipalya)
+Potato,Potato,2025-02-04,6,900.0,458.0,True,Bagepalli,Bangalore
+Potato,Potato,2025-02-05,4,400.0,0.0,False,Malur,Malur
+Potato,Potato,2025-02-06,4,480.0,0.0,False,Malur,Malur
+Potato,Potato,2025-02-07,3,1000.0,72.0,True,Udupi,Davangere
+Potato,Potato,2025-02-11,5,700.0,150.0,True,Mysore (Bandipalya),Bangalore
+Potato,Potato,2025-02-12,4,1000.0,6.0,True,Udupi,Malur
+Potato,Potato,2025-02-13,6,1350.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-02-14,5,900.0,0.0,False,Bangalore,Bangalore
+Potato,Potato,2025-02-15,6,2203.0,1497.0,True,Nanjangud,Bangalore
+Potato,Potato,2025-02-17,5,1030.0,824.0,True,Nanjangud,Bangalore
+Potato,Potato,2025-02-18,6,2253.0,1797.0,True,Nanjangud,Bangalore
+Potato,Potato,2025-02-19,7,2233.0,87.0,True,Nanjangud,Ramanagara
+Potato,Potato,2025-02-20,6,900.0,258.0,True,Bagepalli,Bangalore
+Potato,Potato,2025-02-21,4,300.0,206.0,True,Malur,Bangalore
+Potato,Potato,2025-02-24,4,1100.0,0.0,False,Malur,Malur
+Potato,Potato,2025-02-25,3,2003.0,1571.0,True,Nanjangud,Malur
+Potato,Potato,2025-02-27,6,700.0,284.0,True,Hassan,Malur
+Potato,Potato,2025-02-28,6,800.0,44.0,True,Mysore (Bandipalya),Malur
+Potato,Potato,2025-03-12,3,1100.0,900.0,True,Davangere,Hassan
+Potato,Potato,2025-03-15,4,1200.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-03-19,3,800.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-03-27,3,800.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-03-29,3,800.0,34.0,True,Davangere,Malur
+Potato,Potato,2025-04-04,4,500.0,190.0,True,Davangere,Mysore (Bandipalya)
+Potato,Potato,2025-04-05,4,700.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-04-15,3,800.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-04-16,3,300.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-04-19,5,1100.0,790.0,True,Davangere,Mysore (Bandipalya)
+Potato,Potato,2025-04-21,3,1730.0,0.0,False,Nanjangud,Nanjangud
+Potato,Potato,2025-04-23,3,1330.0,0.0,False,Nanjangud,Nanjangud
+Potato,Potato,2025-04-24,3,1164.0,0.0,False,Nanjangud,Nanjangud
+Potato,Potato,2025-04-28,3,200.0,0.0,False,Malur,Malur
+Potato,Potato,2025-05-02,3,700.0,272.0,True,Udupi,Hassan
+Potato,Potato,2025-05-03,3,500.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-07,3,610.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-08,3,510.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-12,3,700.0,162.0,True,Udupi,Mysore (Bandipalya)
+Potato,Potato,2025-05-14,3,500.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-16,3,650.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-17,4,1200.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-05-21,3,660.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-22,3,3300.0,2572.0,True,Udupi,Davangere
+Potato,Potato,2025-05-23,3,450.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-27,4,700.0,0.0,False,Ramanagara,Ramanagara
+Potato,Potato,2025-05-28,3,700.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-05-30,4,600.0,0.0,False,Malur,Malur
+Potato,Potato,2025-05-31,3,600.0,0.0,False,Davangere,Davangere
+Potato,Potato,2025-06-04,4,750.0,438.0,True,Davangere,Gowribidanoor
+Potato,Potato,2025-06-05,3,500.0,88.0,True,Davangere,Gowribidanoor
+Potato,Potato,2025-06-06,3,450.0,38.0,True,Davangere,Gowribidanoor
+Potato,Potato,2025-06-10,4,1200.0,900.0,True,Davangere,Hassan
+Tomato,Hybrid,2023-06-16,3,2800.0,0.0,False,Kanakapura,Kanakapura
+Tomato,Hybrid,2023-07-17,3,450.0,0.0,False,Kanakapura,Kanakapura
+Tomato,Hybrid,2023-07-18,4,900.0,702.0,True,Nagamangala,Kanakapura
+Tomato,Hybrid,2023-07-20,4,5000.0,902.0,True,Nagamangala,Kanakapura
+Tomato,Hybrid,2023-07-21,4,6600.0,0.0,False,Kanakapura,Kanakapura
+Tomato,Hybrid,2023-07-24,3,1600.0,0.0,False,Kanakapura,Kanakapura
+Tomato,Hybrid,2023-08-04,3,3000.0,0.0,False,Kanakapura,Kanakapura
+Tomato,Tomato,2023-06-06,17,1886.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-07,19,2250.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-08,19,2150.0,200.0,True,Hassan,Ramanagara
+Tomato,Tomato,2023-06-09,18,1950.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-10,11,2200.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-11,9,2150.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-12,20,2200.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-13,18,2500.0,230.0,True,Channapatana,Ramanagara
+Tomato,Tomato,2023-06-14,21,3200.0,762.0,True,Gowribidanoor,Ramanagara
+Tomato,Tomato,2023-06-15,21,3100.0,262.0,True,Gowribidanoor,Ramanagara
+Tomato,Tomato,2023-06-16,19,3000.0,262.0,True,Gowribidanoor,Ramanagara
+Tomato,Tomato,2023-06-17,19,3050.0,262.0,True,Gowribidanoor,Ramanagara
+Tomato,Tomato,2023-06-18,8,3000.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-19,21,3200.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-20,19,2800.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-21,20,3400.0,422.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-06-22,20,3400.0,172.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-06-23,20,3400.0,672.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-06-24,12,6000.0,800.0,True,Chintamani,Ramanagara
+Tomato,Tomato,2023-06-25,8,4667.0,3857.0,True,Srinivasapur,Mulabagilu
+Tomato,Tomato,2023-06-26,19,7500.0,2440.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-06-27,19,6500.0,1440.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-06-28,20,7500.0,2440.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-06-29,10,6000.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-06-30,21,7500.0,1440.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-07-01,18,7000.0,940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-07-02,11,7000.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-03,19,7000.0,940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-07-04,19,6667.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-05,21,6334.0,940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-07-06,21,7467.0,1700.0,True,Hassan,Ramanagara
+Tomato,Tomato,2023-07-07,21,6334.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-08,12,5667.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-09,10,4400.0,210.0,True,Mysore (Bandipalya),Ramanagara
+Tomato,Tomato,2023-07-10,19,4700.0,210.0,True,Mysore (Bandipalya),Ramanagara
+Tomato,Tomato,2023-07-11,19,5400.0,716.0,True,Srinivasapur,Ramanagara
+Tomato,Tomato,2023-07-12,19,5500.0,440.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-07-13,20,5300.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-14,18,5167.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-15,21,7600.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-16,11,4500.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-17,20,4700.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-18,22,4500.0,772.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-07-19,17,5000.0,272.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-07-20,21,5000.0,1940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-07-21,22,5667.0,1272.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-07-22,13,8770.0,1520.0,True,Belgaum,Ramanagara
+Tomato,Tomato,2023-07-23,11,6200.0,210.0,True,Mysore (Bandipalya),Ramanagara
+Tomato,Tomato,2023-07-24,22,9600.0,2440.0,True,Shimoga,Ramanagara
+Tomato,Tomato,2023-07-25,21,9500.0,2440.0,True,Shimoga,Ramanagara
+Tomato,Tomato,2023-07-26,22,8500.0,772.0,True,Udupi,Ramanagara
+Tomato,Tomato,2023-07-27,22,8500.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-28,22,8100.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-07-29,10,11192.0,1383.0,True,Srinivasapur,Ramanagara
+Tomato,Tomato,2023-07-30,9,8500.0,0.0,False,Nagamangala,Nagamangala
+Tomato,Tomato,2023-07-31,19,11400.0,2854.0,True,Tumkur,Ramanagara
+Tomato,Tomato,2023-08-01,22,11500.0,1940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-08-02,21,11400.0,2940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-08-03,21,11500.0,2940.0,True,"Binny Mill (F&V), Bangalore",Ramanagara
+Tomato,Tomato,2023-08-04,21,8800.0,876.0,True,Nagamangala,Ramanagara
+Tomato,Tomato,2023-08-05,17,8800.0,2792.0,True,Udupi,Channapatana
+Tomato,Tomato,2023-08-06,11,6900.0,0.0,False,Ramanagara,Ramanagara
+Tomato,Tomato,2023-08-07,5,8300.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-08-08,3,2000.0,1260.0,True,Chickkaballapura,Channapatana
+Tomato,Tomato,2023-08-10,5,6140.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-08-11,5,3500.0,2660.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-08-18,4,1000.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-08-19,3,2550.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Tomato,Tomato,2023-08-22,3,1900.0,510.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-08-23,5,2200.0,0.0,False,Channapatana,Channapatana
+Tomato,Tomato,2023-08-24,3,1750.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-08-25,3,100.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-08-30,3,2400.0,280.0,True,Belgaum,"Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-01,4,700.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-02,6,1200.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-04,3,500.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-08,4,1700.0,860.0,True,Belgaum,Chintamani
+Tomato,Tomato,2023-09-19,5,1300.0,360.0,True,Davangere,"Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-20,5,2000.0,1614.0,True,K.R. Pet,Channapatana
+Tomato,Tomato,2023-09-21,5,1970.0,1564.0,True,K.R. Pet,Channapatana
+Tomato,Tomato,2023-09-22,3,300.0,0.0,False,Doddaballa Pur,Doddaballa Pur
+Tomato,Tomato,2023-09-25,3,500.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-26,4,300.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-09-27,4,619.0,0.0,False,Chintamani,Chintamani
+Tomato,Tomato,2023-09-30,3,600.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-10-03,3,200.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-10-04,4,450.0,410.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-10-05,5,450.0,360.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-10-09,3,160.0,0.0,False,Channapatana,Channapatana
+Tomato,Tomato,2023-10-11,5,370.0,110.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-10-12,3,300.0,60.0,True,Arasikere,Chintamani
+Tomato,Tomato,2023-10-16,3,600.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-10-17,4,900.0,860.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-10-18,3,950.0,910.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-10-19,4,600.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-10-20,4,300.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-10-21,4,308.0,142.0,True,Arasikere,Bagepalli
+Tomato,Tomato,2023-10-25,4,800.0,560.0,True,"Binny Mill (F&V), Bangalore",Channapatana
+Tomato,Tomato,2023-10-27,3,750.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-10-28,4,800.0,0.0,False,Channapatana,Channapatana
+Tomato,Tomato,2023-10-30,3,750.0,0.0,False,Channapatana,Channapatana
+Tomato,Tomato,2023-11-04,4,961.0,0.0,False,"Binny Mill (F&V), Bangalore","Binny Mill (F&V), Bangalore"
+Tomato,Tomato,2023-11-06,4,1385.0,0.0,False,Channapatana,Channapatana

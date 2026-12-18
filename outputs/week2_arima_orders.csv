@@ -1,0 +1,177 @@
+Commodity,fold,series_id,order,fallback,n_train_s,n_test_s
+Onion,1,Onion | Bangalore | Bangalore-Samall,"(1, 0, 1)",False,182,39
+Onion,1,Onion | Bangalore | Local,"(0, 0, 0)",False,182,39
+Onion,1,Onion | Bangalore | Onion,"(0, 0, 0)",False,182,39
+Onion,1,Onion | Bangalore | Puna,"(0, 0, 0)",False,182,39
+Onion,1,Onion | Belgaum | Pusa-Red,"(1, 0, 0)",False,178,44
+Onion,1,Onion | Bijapur | Onion,"(1, 0, 0)",False,66,14
+Onion,1,Onion | Chickkaballapura | Beelary-Red,"(0, 0, 0)",False,68,13
+Onion,1,Onion | Chikkamagalore | Other,"(2, 0, 0)",False,167,42
+Onion,1,Onion | Davangere | Onion,"(2, 0, 0)",False,218,45
+Onion,1,Onion | Doddaballa Pur | Onion,"(0, 0, 1)",False,92,14
+Onion,1,Onion | Gowribidanoor | Onion,"(1, 0, 0)",False,118,22
+Onion,1,Onion | Hassan | Other,"(0, 0, 1)",False,79,15
+Onion,1,Onion | Hubli (Amaragol) | Local,"(0, 0, 1)",False,164,29
+Onion,1,Onion | Hubli (Amaragol) | Puna,"(0, 0, 1)",False,242,51
+Onion,1,Onion | Hubli (Amaragol) | Telagi,"(0, 0, 1)",False,208,49
+Onion,1,Onion | Mysore (Bandipalya) | Other,"(1, 0, 0)",False,126,33
+Onion,1,Onion | Raichur | Onion,"(0, 0, 1)",False,85,37
+Onion,1,Onion | Shimoga | Onion,"(2, 0, 0)",False,195,33
+Onion,1,Onion | Udupi | Onion,"(0, 0, 0)",False,185,40
+Onion,2,Onion | Bangalore | Bangalore-Samall,"(1, 0, 1)",False,221,41
+Onion,2,Onion | Bangalore | Local,"(0, 0, 0)",False,221,41
+Onion,2,Onion | Bangalore | Onion,"(0, 0, 0)",False,221,41
+Onion,2,Onion | Bangalore | Puna,"(0, 0, 0)",False,221,41
+Onion,2,Onion | Belgaum | Pusa-Red,"(1, 0, 0)",False,222,48
+Onion,2,Onion | Bijapur | Onion,"(1, 0, 0)",False,80,16
+Onion,2,Onion | Chickkaballapura | Beelary-Red,"(0, 0, 0)",False,81,12
+Onion,2,Onion | Chikkamagalore | Other,"(2, 0, 0)",False,209,45
+Onion,2,Onion | Davangere | Onion,"(2, 0, 0)",False,263,47
+Onion,2,Onion | Doddaballa Pur | Onion,"(0, 0, 1)",False,106,17
+Onion,2,Onion | Hassan | Other,"(0, 0, 1)",False,94,10
+Onion,2,Onion | Hubli (Amaragol) | Local,"(0, 0, 1)",False,193,20
+Onion,2,Onion | Hubli (Amaragol) | Puna,"(0, 0, 1)",False,293,51
+Onion,2,Onion | Hubli (Amaragol) | Telagi,"(0, 0, 1)",False,257,31
+Onion,2,Onion | Mysore (Bandipalya) | Other,"(1, 0, 0)",False,159,39
+Onion,2,Onion | Raichur | Onion,"(0, 0, 1)",False,122,45
+Onion,2,Onion | Shimoga | Onion,"(1, 0, 0)",False,228,46
+Onion,2,Onion | Udupi | Onion,"(0, 0, 0)",False,225,35
+Onion,3,Onion | Bangalore | Bangalore-Samall,"(1, 0, 1)",False,262,20
+Onion,3,Onion | Bangalore | Local,"(0, 0, 0)",False,262,20
+Onion,3,Onion | Bangalore | Onion,"(0, 0, 0)",False,262,20
+Onion,3,Onion | Bangalore | Puna,"(0, 0, 0)",False,262,20
+Onion,3,Onion | Belgaum | Pusa-Red,"(1, 0, 0)",False,270,35
+Onion,3,Onion | Bijapur | Onion,"(1, 0, 0)",False,96,11
+Onion,3,Onion | Chickkaballapura | Beelary-Red,"(0, 0, 1)",False,93,43
+Onion,3,Onion | Chikkamagalore | Other,"(2, 0, 0)",False,254,33
+Onion,3,Onion | Davangere | Onion,"(2, 0, 0)",False,310,38
+Onion,3,Onion | Doddaballa Pur | Onion,"(0, 0, 1)",False,123,17
+Onion,3,Onion | Gowribidanoor | Onion,"(1, 0, 0)",False,143,3
+Onion,3,Onion | Hassan | Other,"(0, 0, 1)",False,104,8
+Onion,3,Onion | Hubli (Amaragol) | Local,"(1, 0, 1)",False,213,42
+Onion,3,Onion | Hubli (Amaragol) | Puna,"(0, 0, 1)",False,344,38
+Onion,3,Onion | Hubli (Amaragol) | Telagi,"(0, 0, 1)",False,288,38
+Onion,3,Onion | Mysore (Bandipalya) | Other,"(0, 0, 1)",False,198,22
+Onion,3,Onion | Raichur | Onion,"(0, 0, 1)",False,167,18
+Onion,3,Onion | Shimoga | Onion,"(2, 0, 0)",False,274,34
+Onion,3,Onion | Udupi | Onion,"(0, 0, 0)",False,260,32
+Onion,4,Onion | Bangalore | Bangalore-Samall,"(1, 0, 1)",False,282,13
+Onion,4,Onion | Bangalore | Local,"(0, 0, 0)",False,282,13
+Onion,4,Onion | Bangalore | Onion,"(0, 0, 0)",False,282,13
+Onion,4,Onion | Bangalore | Puna,"(0, 0, 0)",False,282,13
+Onion,4,Onion | Belgaum | Pusa-Red,"(1, 0, 0)",False,305,14
+Onion,4,Onion | Bijapur | Onion,"(1, 0, 0)",False,107,6
+Onion,4,Onion | Chickkaballapura | Beelary-Red,"(0, 0, 1)",False,136,28
+Onion,4,Onion | Chikkamagalore | Other,"(2, 0, 0)",False,287,32
+Onion,4,Onion | Davangere | Onion,"(2, 0, 0)",False,348,40
+Onion,4,Onion | Doddaballa Pur | Onion,"(0, 0, 1)",False,140,4
+Onion,4,Onion | Gowribidanoor | Onion,"(1, 0, 0)",False,146,3
+Onion,4,Onion | Hassan | Other,"(0, 0, 1)",False,112,6
+Onion,4,Onion | Hubli (Amaragol) | Local,"(1, 0, 1)",False,255,23
+Onion,4,Onion | Hubli (Amaragol) | Puna,"(0, 0, 1)",False,382,30
+Onion,4,Onion | Hubli (Amaragol) | Telagi,"(0, 0, 1)",False,326,10
+Onion,4,Onion | Mysore (Bandipalya) | Other,"(1, 0, 0)",False,221,20
+Onion,4,Onion | Shimoga | Onion,"(2, 0, 0)",False,308,41
+Onion,4,Onion | Udupi | Onion,"(0, 0, 0)",False,292,37
+Onion,5,Onion | Chickkaballapura | Beelary-Red,"(0, 0, 1)",False,164,31
+Onion,5,Onion | Chikkamagalore | Other,"(2, 0, 0)",False,319,38
+Onion,5,Onion | Davangere | Onion,"(2, 0, 0)",False,388,42
+Onion,5,Onion | Hassan | Other,"(0, 0, 1)",False,118,4
+Onion,5,Onion | Hubli (Amaragol) | Local,"(1, 0, 1)",False,278,12
+Onion,5,Onion | Hubli (Amaragol) | Puna,"(0, 0, 1)",False,412,40
+Onion,5,Onion | Hubli (Amaragol) | Telagi,"(0, 0, 1)",False,336,5
+Onion,5,Onion | Mysore (Bandipalya) | Other,"(0, 0, 1)",False,241,9
+Onion,5,Onion | Shimoga | Onion,"(2, 0, 0)",False,349,41
+Onion,5,Onion | Udupi | Onion,"(0, 0, 0)",False,329,29
+Potato,1,Potato | Bangalore | Local,"(1, 0, 1)",False,218,49
+Potato,1,Potato | Bangalore | Potato,"(1, 0, 1)",False,218,49
+Potato,1,Potato | Belgaum | Local,"(1, 0, 1)",False,233,54
+Potato,1,Potato | Chickkaballapura | Local,"(1, 0, 1)",False,71,10
+Potato,1,Potato | Chikkamagalore | Other,"(0, 0, 1)",False,257,49
+Potato,1,Potato | Davangere | Potato,"(0, 0, 1)",False,215,41
+Potato,1,Potato | Hassan | Potato,"(1, 0, 1)",False,83,15
+Potato,1,Potato | Hubli (Amaragol) | Potato,"(1, 0, 1)",False,283,56
+Potato,1,Potato | Kolar | Local,"(0, 0, 1)",False,171,53
+Potato,1,Potato | Mysore (Bandipalya) | Potato,"(1, 0, 1)",False,104,32
+Potato,1,Potato | Shimoga | Local,"(0, 0, 1)",False,212,46
+Potato,1,Potato | Udupi | Potato,"(0, 0, 0)",False,219,37
+Potato,2,Potato | Bangalore | Local,"(0, 0, 0)",False,267,37
+Potato,2,Potato | Bangalore | Potato,"(1, 0, 1)",False,267,37
+Potato,2,Potato | Belgaum | Local,"(1, 0, 1)",False,287,52
+Potato,2,Potato | Chickkaballapura | Local,"(1, 0, 1)",False,81,35
+Potato,2,Potato | Chikkamagalore | Other,"(0, 0, 1)",False,306,46
+Potato,2,Potato | Davangere | Potato,"(0, 0, 1)",False,256,38
+Potato,2,Potato | Hassan | Potato,"(1, 0, 1)",False,98,15
+Potato,2,Potato | Hubli (Amaragol) | Potato,"(1, 0, 1)",False,339,47
+Potato,2,Potato | Kolar | Local,"(0, 0, 1)",False,224,33
+Potato,2,Potato | Mysore (Bandipalya) | Potato,"(1, 0, 1)",False,136,22
+Potato,2,Potato | Shimoga | Local,"(0, 0, 1)",False,258,41
+Potato,2,Potato | Udupi | Potato,"(0, 0, 0)",False,256,28
+Potato,3,Potato | Bangalore | Local,"(1, 0, 1)",False,304,26
+Potato,3,Potato | Bangalore | Potato,"(1, 0, 1)",False,304,26
+Potato,3,Potato | Belgaum | Local,"(1, 0, 1)",False,339,45
+Potato,3,Potato | Chickkaballapura | Local,"(1, 0, 1)",False,116,43
+Potato,3,Potato | Chikkamagalore | Other,"(0, 0, 1)",False,352,43
+Potato,3,Potato | Davangere | Potato,"(0, 0, 1)",False,294,35
+Potato,3,Potato | Hubli (Amaragol) | Potato,"(1, 0, 1)",False,386,51
+Potato,3,Potato | Kolar | Local,"(0, 0, 1)",False,257,33
+Potato,3,Potato | Mysore (Bandipalya) | Potato,"(1, 0, 1)",False,158,6
+Potato,3,Potato | Shimoga | Local,"(0, 0, 1)",False,299,41
+Potato,3,Potato | Udupi | Potato,"(0, 0, 0)",False,284,30
+Potato,4,Potato | Bangalore | Local,"(1, 0, 1)",False,330,24
+Potato,4,Potato | Bangalore | Potato,"(1, 0, 1)",False,330,24
+Potato,4,Potato | Belgaum | Local,"(1, 0, 1)",False,384,23
+Potato,4,Potato | Chickkaballapura | Local,"(1, 0, 1)",False,159,34
+Potato,4,Potato | Chikkamagalore | Other,"(0, 0, 1)",False,395,42
+Potato,4,Potato | Davangere | Potato,"(0, 0, 1)",False,329,41
+Potato,4,Potato | Hassan | Potato,"(1, 0, 1)",False,114,6
+Potato,4,Potato | Hubli (Amaragol) | Potato,"(1, 0, 1)",False,437,39
+Potato,4,Potato | Kolar | Local,"(0, 0, 1)",False,290,30
+Potato,4,Potato | Mysore (Bandipalya) | Potato,"(1, 0, 1)",False,164,16
+Potato,4,Potato | Shimoga | Local,"(0, 0, 1)",False,340,47
+Potato,4,Potato | Udupi | Potato,"(1, 0, 1)",False,314,39
+Potato,5,Potato | Chickkaballapura | Local,"(1, 0, 1)",False,193,35
+Potato,5,Potato | Chikkamagalore | Other,"(0, 0, 1)",False,437,49
+Potato,5,Potato | Davangere | Potato,"(0, 0, 1)",False,370,38
+Potato,5,Potato | Hassan | Potato,"(0, 0, 1)",False,120,3
+Potato,5,Potato | Hubli (Amaragol) | Potato,"(1, 0, 1)",False,476,42
+Potato,5,Potato | Kolar | Local,"(0, 0, 1)",False,320,35
+Potato,5,Potato | Mysore (Bandipalya) | Potato,"(1, 0, 1)",False,180,9
+Potato,5,Potato | Shimoga | Local,"(0, 0, 1)",False,387,47
+Potato,5,Potato | Udupi | Potato,"(1, 0, 1)",False,353,34
+Tomato,1,Tomato | Bagepalli | Tomato,"(0, 0, 0)",False,59,7
+Tomato,1,Tomato | Bangarpet | Tomato,"(0, 0, 0)",False,44,2
+Tomato,1,Tomato | Belgaum | Tomato,"(0, 0, 0)",False,39,3
+Tomato,1,"Tomato | Binny Mill (F&V), Bangalore | Tomato","(1, 0, 0)",False,52,5
+Tomato,1,Tomato | Channapatana | Tomato,"(0, 0, 0)",False,44,6
+Tomato,1,Tomato | Chikkamagalore | Tomato,"(0, 0, 0)",False,49,3
+Tomato,1,Tomato | Chintamani | Tomato,"(0, 0, 1)",False,62,3
+Tomato,1,Tomato | Davangere | Tomato,"(1, 0, 0)",False,39,2
+Tomato,2,Tomato | Bagepalli | Tomato,"(0, 0, 0)",False,66,4
+Tomato,2,Tomato | Bangarpet | Tomato,"(0, 0, 0)",False,46,9
+Tomato,2,"Tomato | Binny Mill (F&V), Bangalore | Tomato","(0, 0, 0)",False,57,5
+Tomato,2,Tomato | Channapatana | Tomato,"(0, 0, 0)",False,50,3
+Tomato,2,Tomato | Chickkaballapura | Tomato,"(1, 0, 1)",False,50,3
+Tomato,2,Tomato | Chikkamagalore | Tomato,"(0, 0, 0)",False,52,4
+Tomato,2,Tomato | Chintamani | Tomato,"(0, 0, 0)",False,65,2
+Tomato,2,Tomato | Davangere | Tomato,"(2, 0, 0)",False,41,4
+Tomato,3,Tomato | Bangarpet | Tomato,"(0, 0, 0)",False,55,5
+Tomato,3,Tomato | Belgaum | Tomato,"(1, 0, 1)",False,44,1
+Tomato,3,"Tomato | Binny Mill (F&V), Bangalore | Tomato","(0, 0, 0)",False,62,9
+Tomato,3,Tomato | Channapatana | Tomato,"(0, 0, 0)",False,53,5
+Tomato,3,Tomato | Chikkamagalore | Tomato,"(1, 0, 1)",False,56,3
+Tomato,3,Tomato | Chintamani | Tomato,"(0, 0, 0)",False,67,4
+Tomato,3,Tomato | Davangere | Tomato,"(2, 0, 0)",False,45,4
+Tomato,4,Tomato | Bangarpet | Tomato,"(0, 0, 0)",False,60,8
+Tomato,4,"Tomato | Binny Mill (F&V), Bangalore | Tomato","(0, 0, 0)",False,71,5
+Tomato,4,Tomato | Channapatana | Tomato,"(0, 0, 0)",False,58,4
+Tomato,4,Tomato | Chikkamagalore | Tomato,"(1, 0, 0)",False,59,3
+Tomato,4,Tomato | Chintamani | Tomato,"(0, 0, 0)",False,71,6
+Tomato,4,Tomato | Davangere | Tomato,"(2, 0, 0)",False,49,3
+Tomato,5,Tomato | Bagepalli | Tomato,"(0, 0, 0)",False,70,5
+Tomato,5,Tomato | Bangarpet | Tomato,"(0, 0, 0)",False,68,6
+Tomato,5,Tomato | Belgaum | Tomato,"(1, 0, 1)",False,45,5
+Tomato,5,"Tomato | Binny Mill (F&V), Bangalore | Tomato","(0, 0, 0)",False,76,4
+Tomato,5,Tomato | Channapatana | Tomato,"(0, 0, 0)",False,62,5
+Tomato,5,Tomato | Chikkamagalore | Tomato,"(1, 0, 1)",False,62,5
+Tomato,5,Tomato | Chintamani | Tomato,"(0, 0, 0)",False,77,5

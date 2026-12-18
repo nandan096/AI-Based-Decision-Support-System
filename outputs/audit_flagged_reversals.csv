@@ -1,0 +1,15 @@
+STATE,District Name,Market Name,Commodity,Variety,Price Date,Grade,Min_Price,Max_Price,Modal_Price,n_merged_rows,series_id,prev_p,next_p,is_isolated_3x_reversal
+Karnataka,hassan,Arasikere,Onion,Onion,2024-11-11,FAQ,1000.0,1800.0,1000.0,1,Onion | Arasikere | Onion,3000.0,7000.0,True
+Karnataka,kolar,Bangarpet,Onion,Local,2023-11-07,FAQ,5000.0,6000.0,5500.0,1,Onion | Bangarpet | Local,1200.0,1300.0,True
+Karnataka,kolar,Chintamani,Onion,Onion,2023-08-21,FAQ,200.0,400.0,300.0,1,Onion | Chintamani | Onion,2000.0,2500.0,True
+Karnataka,hassan,Hassan,Onion,Other,2024-02-21,FAQ,600.0,750.0,650.0,1,Onion | Hassan | Other,2123.0,2050.0,True
+Karnataka,mandya,K.R. Pet,Onion,Onion,2023-10-20,FAQ,1000.0,1000.0,1000.0,1,Onion | K.R. Pet | Onion,3000.0,3000.0,True
+Karnataka,koppal,Koppal,Onion,Onion,2023-10-26,FAQ,300.0,450.0,375.0,1,Onion | Koppal | Onion,2250.0,5750.0,True
+Karnataka,tumkur,Tumkur,Onion,Other,2023-07-05,FAQ,8500.0,12800.0,9400.0,1,Onion | Tumkur | Other,980.0,1180.0,True
+Karnataka,kolar,Chickkaballapura,Potato,Local,2024-12-28,FAQ,400.0,900.0,600.0,1,Potato | Chickkaballapura | Local,2000.0,2000.0,True
+Karnataka,shimoga,Shimoga,Potato,Local,2024-07-08,FAQ,3000.0,35000.0,32250.0,1,Potato | Shimoga | Local,3500.0,3400.0,True
+Karnataka,hassan,Arasikere,Tomato,Tomato,2023-08-07,FAQ,8000.0,8000.0,8000.0,1,Tomato | Arasikere | Tomato,2000.0,2000.0,True
+Karnataka,kolar,Chintamani,Tomato,Tomato,2023-06-13,FAQ,100.0,500.0,300.0,1,Tomato | Chintamani | Tomato,1660.0,1733.0,True
+Karnataka,chikmagalur,Kadur,Tomato,Tomato,2023-07-12,FAQ,1660.0,8325.0,1660.0,1,Tomato | Kadur | Tomato,6660.0,5950.0,True
+Karnataka,mysore,Mysore (Bandipalya),Tomato,Tomato,2023-07-05,FAQ,600.0,800.0,700.0,1,Tomato | Mysore (Bandipalya) | Tomato,7400.0,7400.0,True
+Karnataka,mysore,Mysore (Bandipalya),Tomato,Tomato,2023-07-31,FAQ,800.0,1000.0,900.0,1,Tomato | Mysore (Bandipalya) | Tomato,9900.0,8400.0,True

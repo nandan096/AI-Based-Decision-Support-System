@@ -1,0 +1,16 @@
+stage,commodity,rows,unique_dates,unique_markets,unique_series
+0_raw_ka,Onion,6349,586,43,60
+0_raw_ka,Potato,5191,689,35,45
+0_raw_ka,Tomato,1414,143,35,38
+1_valid_positive_ordered,Onion,6349,586,43,60
+1_valid_positive_ordered,Potato,5191,689,35,45
+1_valid_positive_ordered,Tomato,1414,143,35,38
+2_drop_lt_200_unit_err,Onion,6330,586,43,60
+2_drop_lt_200_unit_err,Potato,5174,689,35,45
+2_drop_lt_200_unit_err,Tomato,1412,143,35,38
+3_dedup_mkt_variety_date,Onion,6330,586,43,60
+3_dedup_mkt_variety_date,Potato,5174,689,35,45
+3_dedup_mkt_variety_date,Tomato,1412,143,35,38
+4_drop_isolated_3x_rev,Onion,6323,586,43,60
+4_drop_isolated_3x_rev,Potato,5172,689,35,45
+4_drop_isolated_3x_rev,Tomato,1407,143,35,38

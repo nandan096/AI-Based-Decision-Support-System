@@ -1,0 +1,4 @@
+Crop,n_dates,month_chi2_cl,month_p_cl,dow_chi2_cl,dow_p_cl,r_lag1_gap7,r_lag1_gap3
+Onion,562,29.67,0.0,0.23,0.8924,-0.3805,-0.3407
+Potato,670,5.35,0.069,2.22,0.3291,-0.4907,-0.5012
+Tomato,130,22.98,0.0,9.22,0.0099,-0.1378,-0.1702

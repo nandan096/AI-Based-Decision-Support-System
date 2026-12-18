@@ -76,9 +76,13 @@ with st.sidebar:
         f"{r['Market Name']} — {r['Variety']} ({int(r['n_days'])} d)"
         for _, r in series_opts.iterrows()
     ]
+    _var_mkts = crop_panel.groupby("Variety")["Market Name"].nunique()
+    _multi = (series_opts["Variety"].map(_var_mkts) >= 3).tolist()
+    _default_idx = next((i for i, ok in enumerate(_multi) if ok), 0)
     selected_idx = st.selectbox(
         f"Market & Variety (min {min_days} days)",
         range(len(labels)),
+        index=_default_idx,
         format_func=lambda i: labels[i],
     )
     sel_market = str(series_opts.iloc[selected_idx]["Market Name"])
@@ -125,6 +129,10 @@ with st.sidebar:
 # ----------------------------------------------------
 # Stale-Data Banner (especially Tomato ending 2023-11-06)
 # ----------------------------------------------------
+st.caption(
+    f"**Historical demo:** prices come from the AGMARKNET archive (latest {crop} record: "
+    f"{crop_meta['data_latest_date']}), not today's market."
+)
 if crop == "Tomato":
     st.warning(
         "**Stale Historical Window (Tomato):** Latest Karnataka Tomato record in this dataset is "
